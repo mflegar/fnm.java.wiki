@@ -395,8 +395,8 @@ obrasca vratio na osnovni tijek.
 
 
 # Sekvencijski dijagrami
-
-![slika](SequenceDiagram1.png)
+Sequence Diagram for Functional requirements 1,2,3 and 4
+![SequenceDiagram1](https://github.com/user-attachments/assets/2055be24-a140-4c6f-b0b3-82648ba11ea7)
 
 
 
