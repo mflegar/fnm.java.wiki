@@ -59,6 +59,6 @@ As for other platforms, the most similar to our application would be _**Jira**_,
 ## Potential audience and future development opportunities
 We believe that our application could primarily be useful to universities that have courses related to research, in order to more easily organize teams and follow the development of the project. Also, it can be useful to young startup investors in the field of artificial intelligence in order to ensure the quality of their algorithms at the very beginning of work. The good thing is that we could adapt our application to different types of users,  from simpler to more complex. 
 
-With further development, we would certainly connect the application to additional relevant databases.
-Also, it would be good to enable the user to log in as a project manager (team leader),if he is one, when opening the system, and not just have the option to choose the role of institution manager or researcher.
+With further development, we would certainly connect the application to additional relevant databases, except PubMed or arXiv database.
+Also, it would be good to enable the user to log in as a project manager (team leader), if he is one, when opening the system, not just to have the option to choose the role of institution manager (the institution leader) or researcher.
 
