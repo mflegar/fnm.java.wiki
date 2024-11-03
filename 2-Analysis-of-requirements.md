@@ -20,11 +20,11 @@
 | Request ID | Description                                                                                                                                          | Priority |
 |-------------|-------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
 | NF-001      | The application should ensure the confidentiality, integrity, and availability of user data.                                                                      | High    |
-| NF-002   | The application should be easy to use for all intended users.                                                                                                    | Visok     |
-| NF-3.1.7.1  | Kôd sustava treba biti dokumentiran prema "Code Conventions for the Java Programming Language" dostupnim na [Oracle](https://www.oracle.com/java/technologies/cc-java-programming-language.html). | Visok     |
-| NF-3.1.7.2  | Sustav treba biti opisan putem dokumenta oblikovanja /SRS/.                                                                                  | Visok     |
-| NF-3.1.7.3  | Sustav treba biti popraćen "Priručnikom za rad" koji opisuje pravilnu upotrebu sustava.                                                        | Visok     |
-| NF-3.1.7.4  | Sustav treba imati "Plan implementacije" za pravilno postavljanje sustava.                                                                      | Visok     |
+| NF-002   | The application should be easy to use for all intended users.                                                                                                    | High    |
+| NF-003 | The application should be able to handle a large number of users and projects without compromising performance. | High     |
+| NF-004  | The application should respond quickly to user interactions and load times should be minimized.                                                                                  | High    |
+| NF-005  | The application should be reliable, users should be able to use it without expecting crashes and errors and in case they do happen, data should not be lost.                                                       | High     |
+
 
 
 
