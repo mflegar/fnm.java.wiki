@@ -32,6 +32,10 @@
 **Institution management**
 * Role: Responsible for the decision to approve or reject projects, overseeing the costs of all projects.
 * Interests: Practical overview of all projects and simple cost control tools.
+**Researchers**
+* Role: Users of the application who work on research projects. They propose new projects and   execute tasks. They are the majority of the application's users.
+* Interests: Easy and quick access to collaboration tools and a straightforward project overview
+
 
 ...
 Aktori i njihovi funkcionalni zahtjevi:
