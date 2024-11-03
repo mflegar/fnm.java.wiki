@@ -55,8 +55,6 @@ Furthermore, **improved communication** is facilitated through **an integrated n
 As for other platforms, the most similar to our application would be _**Jira**_, _**Asana**_, _**Github**_  and _**LabArchives**_ which all offer basic task and project managment functionalities but are not intended just to the needs of research institutions focused on artificial intelligence nor offer integration with scientific paper databases or tools for testing AI algorithms. 
 > In the sequel, you can see an example related to the Jira platform.
 ![Jira]( https://bigpicture.one/wp-content/uploads/2023/01/4-project-progress-status-aggregation.png)
-![Asana](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj9L0uQeKViUwVJezZMePf4B-A2WqsPz5cqQ&s)
-
 ## Potential audience and future development opportunities
 We believe that our application could primarily be useful to universities that have courses related to research, in order to more easily organize teams and follow the development of the project. Also, it can be useful to young startup investors in the field of artificial intelligence in order to ensure the quality of their algorithms at the very beginning of work. The good thing is that we could adapt our application to different types of users,  from simpler to more complex. 
 
