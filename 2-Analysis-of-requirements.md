@@ -10,8 +10,9 @@
 | F-006      | The system enables testing the result of the project.                | High     | Stakeholder request        |                Team leader must have consistent communicationwith his team.|
 | F-007      | The system enables the assignment of specific tasks to team members.                                     | High  |   Stakeholder request         | Members must receive assignemnts as soon as possible. |
 | F-008       | The system enables tracking of project work expenses.                         |Medium   |   System status         |Each researcher can only see their own costs.    |
-| F-009     | Each researcher in the institution is enabled to submit their project idea to the institution leader.       |High     | Stakeholder request       | Testing is carried out when the project is completely finished. |
-| F-010       | The system enables printing of costs in the form of a PDF document.                   | Medium   | The institution leader must carefully monitor costs throughout the project.  |              
+| F-009     | The system enables testing the result of the project.       |High     | Stakeholder request       | Testing is carried out when the project is completely finished. |
+| F-010    | The system enables printing of costs in the form of a PDF document.     |Medium     |  The result of the project    | The institution leader must carefully monitor costs throughout the project. |
+          
 
 # Ostali zahtjevi
 
