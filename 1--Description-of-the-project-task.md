@@ -11,6 +11,7 @@ The application will have a responsive design and be adapted for use on various 
 # More detailed description of our project
 ## Introduction
 The goal of our application called _“AI Research Lab Managment“_ (**AIReLM**) is to create a comprehensive platform for managing research projects in the field of artificial intelligence, intended to academic and private institutions with large research teams. The application will enable efficient organization, tracking and monitoring of research processes, including project initiation, proposal approval, task assignment, progress tracking and result testing. It aims to facilitate collaboration among researches, improve transparency in project tracking and also allow for more accurate expense monitoring.
+At the start, the application tracks the institution leader, who creates their own institution. Researchers then join the institution and work under the leader’s guidance on a designated project. Project work is the core component of our application.
 
 ## Sequence of events in the application
 When starting the system, the registration form is displayed. 
