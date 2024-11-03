@@ -23,7 +23,7 @@ If the user selects the institution manager option, he creates his own instituti
 On the other hand, the researcher, after applying, sends a request to the institution under whose sleadership wants to work. Then, researeches of the same interst within one institution form send a project proposal to the institution leader. The leader can approve or reject it. If the idea is approved, **the researcher who created the project idea becomes the project manager (_team leader_)** and form his own team. Then, this person is obliged to give the specific task to each member of the team, using the appropriate form. And, working on the project can start! 
 
 
-While working on the project, the project manager monitors the status of the project and the progress of the work in real time. 
+While working on the project, the project manager monitors **the status of the project** and the progress of the work in real time. 
 Each member of the team (researcher) has an insight into his own costs on his part of the task. 
 Insight into the total cost of the project is available only to the institution leader. 
 
@@ -59,7 +59,6 @@ As for other platforms, the most similar to our application would be _**Jira**_,
 ## Potential audience and future development opportunities
 We believe that our application could primarily be useful to universities that have courses related to research, in order to more easily organize teams and follow the development of the project. Also, it can be useful to young startup investors in the field of artificial intelligence in order to ensure the quality of their algorithms at the very beginning of work. The good thing is that we could adapt our application to different types of users,  from simpler to more complex. 
 
-With further development, we would certainly connect the application to additional relevant database.
-Also, it would be good to enable the user to log in as a project manager (if he is one) when opening the system, and not just have the option to choose 
-the role of institution manager or researcher.
+With further development, we would certainly connect the application to additional relevant databases.
+Also, it would be good to enable the user to log in as a project manager (team leader),if he is one, when opening the system, and not just have the option to choose the role of institution manager or researcher.
 
