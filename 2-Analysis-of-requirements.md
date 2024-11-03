@@ -17,21 +17,10 @@
 
 # Other requirements
 
-Nefunkcionalni zahtjevi i zahtjevi domene primjene dopunjuju funkcionalne zahtjeve.
-Oni opisuju kako se sustav treba ponašati i koja ograničenja treba poštivati
-(performanse, korisničko iskustvo, pouzdanost, standardi kvalitete, sigurnost...). Primjeri
-takvih zahtjeva u Vašem projektu mogu biti: podržani jezici korisničkog sučelja,
-vrijeme odziva, najveći mogući podržani broj korisnika, podržane web/mobilne platforme,
-razina zaštite (protokoli komunikacije, kriptiranje...) ... Svaki takav zahtjev potrebno
-je navesti u jednoj ili dvije rečenice.
-
-Zahtjeve možete grupirati odgovarajućim numeriranjem npr:
-## Zahtjevi za održavanje1
-
-| ID zahtjeva | Opis                                                                                                                                            | Prioritet |
+| Request ID | Description                                                                                                                                          | Priority |
 |-------------|-------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
-| NF-3.1      | Sustav treba biti oblikovan tako da omogućuje jednostavno održavanje.                                                                           | Visok     |
-| NF-3.1.7    | Sustav treba imati dovoljnu dokumentaciju.                                                                                                     | Visok     |
+| NF-001      | The application should ensure the confidentiality, integrity, and availability of user data.                                                                      | High    |
+| NF-002   | The application should be easy to use for all intended users.                                                                                                    | Visok     |
 | NF-3.1.7.1  | Kôd sustava treba biti dokumentiran prema "Code Conventions for the Java Programming Language" dostupnim na [Oracle](https://www.oracle.com/java/technologies/cc-java-programming-language.html). | Visok     |
 | NF-3.1.7.2  | Sustav treba biti opisan putem dokumenta oblikovanja /SRS/.                                                                                  | Visok     |
 | NF-3.1.7.3  | Sustav treba biti popraćen "Priručnikom za rad" koji opisuje pravilnu upotrebu sustava.                                                        | Visok     |
