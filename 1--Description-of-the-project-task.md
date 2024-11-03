@@ -20,7 +20,7 @@ If the user is previously registered, he can log in using his old data.
 On the other hand, an unregistered user is offered the option of registering as _**the leader of the  institution**_ or as _**a researcher**_.
 If the user selects the institution manager option, he creates his own institution using corresponding form.
 
-On the other hand, the researcher, after applying, sends a request to the institution under whose sleadership wants to work. Then, researeches of the same interst within one institution form send a project proposal to the institution leader. The leader can approve or reject it. If the idea is approved, the researcher who created the project idea becomes the project manager (**team leader**) and form his own team. Then, this person is obliged to give the specific task to each member of the team, using the appropriate form. And, working on the project can start! 
+On the other hand, the researcher, after applying, sends a request to the institution under whose sleadership wants to work. Then, researeches of the same interst within one institution form send a project proposal to the institution leader. The leader can approve or reject it. If the idea is approved, **the researcher who created the project idea becomes the project manager (_team leader_)** and form his own team. Then, this person is obliged to give the specific task to each member of the team, using the appropriate form. And, working on the project can start! 
 
 
 While working on the project, the project manager monitors the status of the project and the progress of the work in real time. 
