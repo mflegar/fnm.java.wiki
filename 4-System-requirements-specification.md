@@ -384,11 +384,15 @@ obrasca vratio na osnovni tijek.
 ---
 
 
+
 # Dijagrami obrazaca uporabe
 
-Prikazati odnos aktora i obrazaca uporabe odgovarajućim UML dijagramom. Nije nužno
-nacrtati sve na jednom dijagramu. Modelirati po razinama apstrakcije i skupovima
-srodnih funkcionalnosti.
+![slika](https://github.com/user-attachments/assets/06373a8f-4be6-47a2-b3c0-4069c75ac22c)
+![slika](https://github.com/user-attachments/assets/038e803a-6a6c-497f-8c32-3a390e2831fd)
+![slika](https://github.com/user-attachments/assets/8620ebef-2e68-4b89-8e70-04143252cb33)
+![slika](https://github.com/user-attachments/assets/856d1195-e679-4225-b8ff-8bac67580df4)
+![slika](https://github.com/user-attachments/assets/e36fd7f8-2e5d-42d6-9ccf-65927324c520)
+
 
 # Sekvencijski dijagrami
 
