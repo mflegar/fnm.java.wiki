@@ -28,11 +28,11 @@
 
 
 
-# Dionici
-Navesti dionike koji imaju interes u ovom sustavu ili su nositelji odgovornosti. To su prije svega korisnici, ali i administratori sustava, naručitelji, razvojni tim. Navesti aktore koji izravno koriste ili komuniciraju sa sustavom. Oni mogu imati inicijatorsku ulogu, tj. započinju određene procese u sustavu ili samo sudioničku ulogu, tj. obavljaju određeni posao. Za svakog aktora navesti funkcionalne zahtjeve koji se na njega odnose.
+# Stakeholders
+**Institution management**
+* Role: Responsible for the decision to approve or reject projects, overseeing the costs of all projects.
+* Interests: Practical overview of all projects and simple cost control tools.
 
-Dionik 1
-Dionik 2
 ...
 Aktori i njihovi funkcionalni zahtjevi:
 
