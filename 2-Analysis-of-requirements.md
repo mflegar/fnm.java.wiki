@@ -15,7 +15,7 @@
 | F-011   | The system enables searching of relevant works in an external database.     |Medium     |  The result of the project    | The base which we connect thematically must be related to our project. |
           
 
-# Ostali zahtjevi
+# Other requirements
 
 Nefunkcionalni zahtjevi i zahtjevi domene primjene dopunjuju funkcionalne zahtjeve.
 Oni opisuju kako se sustav treba ponašati i koja ograničenja treba poštivati
