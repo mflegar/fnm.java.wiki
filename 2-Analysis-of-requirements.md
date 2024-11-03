@@ -66,6 +66,11 @@
 * Role: Individuals who use the results obtained from the project.
 * Interests: A quality project that has undergone testing.
 
+# Actors
+A-1 **Unregistered user** (initiator) can:
+* Register in the system as a researcher or the institution leader. (F-001)
+
+
 
 
 
