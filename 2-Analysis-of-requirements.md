@@ -38,15 +38,34 @@
 * Interests: Easy and quick access to collaboration tools and a straightforward project overview
 
 
-...
-Aktori i njihovi funkcionalni zahtjevi:
+**Project Manager**
+* Role: Responsible for assigning tasks within the team.
+* Interests: Simple and practical overview of the project and tasks assigned in real-time and potential costs.
 
-A-1 Aktor 1 (inicijator) može:
-funkcionalnost 1 funkcionalnost 2 F-022; F-007.3
+**Quality Assurance Engineers**
+* Role: Testing models and AI algorithms of the project.
+* Interests: Reliable testing tools.
 
-podfunkcionalnost 1 podfunkcionalnost 2 funkcionalnost 3
+**IT Administrator**
+* Role: Maintains the application.
+* Interests: Application security and performance improvement.
 
-A-2 Aktor 2 (sudionik) može:
-funkcionalnost 1 funkcionalnost 2
+**Investors**
+* Role: Provide funding for the project.
+* Interests: Monitoring project costs and results.
 
-> * numerirane zahtjeve upotrijebiti pri razradi obrazaca uporabe i ispitivanju 
+**External Research Databases**
+* Role: Provide insight into relevant research papers.
+* Interests: Proper connection to the database and access to content important for the project.
+
+**Application development team**
+* Role: The team developing the application.
+* Interests: Clear tasks.
+
+**End Users**
+* Role: Individuals who use the results obtained from the project.
+* Interests: A quality project that has undergone testing.
+
+
+
+
