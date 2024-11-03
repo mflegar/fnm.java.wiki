@@ -11,7 +11,8 @@
 | F-007      | The system enables the assignment of specific tasks to team members.                                     | High  |   Stakeholder request         | Members must receive assignemnts as soon as possible. |
 | F-008       | The system enables tracking of project work expenses.                         |Medium   |   System status         |Each researcher can only see their own costs.    |
 | F-009     | The system enables testing the result of the project.       |High     | Stakeholder request       | Testing is carried out when the project is completely finished. |
-| F-010    | The system enables printing of costs in the form of a PDF document.     |Medium     |  The result of the project    | The institution leader must carefully monitor costs throughout the project. |
+| F-010    | The system enables printing of costs in the form of a PDF document.     |Medium     |  The result of the project    | The institution leader must carefully monitor costs throughout the project. | 
+| F-011   | The system enables searching of relevant works in an external database.     |Medium     |  The result of the project    | The base which we connect thematically must be related to our project. |
           
 
 # Ostali zahtjevi
