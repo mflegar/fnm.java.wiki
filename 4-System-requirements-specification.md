@@ -396,7 +396,7 @@ obrasca vratio na osnovni tijek.
 
 # Sekvencijski dijagrami
 
-![slika]()
+![slika](SequenceDiagram1.png)
 
 
 
