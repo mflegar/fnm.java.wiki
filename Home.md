@@ -1,21 +1,12 @@
-> Dobrodošli na Programsko-inzenjerstvo wiki!
->
-> U nastavku se nalazi predložak dokumentacije pisane u Wiki.
->
-> Izmijenite predložak tako da odgovara vašim zadacima.
-> Napomen: Važno je da svi formalni elementi predloška ostanu prisutni. Time osiguravamo dosljednost u prezentaciji i ocjenjivanju svih timova, a ujedno i lakše praćenje napretka.
->
+# 🛠️ Software Engineering - Fall 2024
 
-# Programsko inženjerstvo ak.god 2024./2025
+<!-- https://www.fer.unizg.hr/_pub/themes_static/fer2016/default/img/UniZg_logo.png -->
+## <img src="images/UNIZG.png" alt="UNIZG" align="right" height="32"> University of Zagreb
 
-## Sveučilište u Zagrebu
+<!-- https://www.fer.unizg.hr/_pub/themes_static/fer2016/default/img/FER_logo.png -->
+## <img src="images/FER.png" alt="FER" align="right" height="28"> Faculty of Electrical Engineering and Computing
 
-## Fakultet elektrotehnike i računarstva
+### AI Research Lab Management - _AIReLM_
 
-# Naziv projekta
-
-##### Tim: <TG01.3>
-
-##### fnm.java
-
-##### Nastavnik: Vlado Sruk
+**Team:** _fnm.java_ `<TG01.3>`<br>
+**Supervisor:** Associate Professor Vlado Sruk, PhD
