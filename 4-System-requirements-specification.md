@@ -396,10 +396,10 @@ obrasca vratio na osnovni tijek.
 
 # Sekvencijski dijagrami
 
-Nacrtati sekvencijske dijagrame koji modeliraju najvažnije dijelove sustava. Ukoliko postoji nedoumica oko odabira, razjasniti s asistentom. Uz svaki
-dijagram napisati detaljni opis dijagrama.
+![slika]()
 
-| izvorne kodove dijagrama pohranjujte u svom GIT-u
+
+
 
 # Provjera uključenosti ključnih funkcionalnosti u obrasce uporabe
 | za prikazane obrasce uporabe tablično navedite koje funkcionalne zahtjeve obuhvaćaju 
