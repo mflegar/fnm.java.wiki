@@ -6,8 +6,8 @@
 | F-002       | The system enables the creation of an institution using the appropriate form.                                        | High  |   Stakeholder request         | The user has to be the institution leader to be enable for doing this request. |
 | F-003       | The system makes it possible to send a request for access to a specific institution.                          |High   |    Stakeholder request         |It is necessary that the user has the role of a researcher to perform this action.     |
 | F-004       | Each researcher in the institution is enabled to submit their project idea to the institution leader.       | High     | Stakeholder 
-request
-       | The institution manager approves only one proposal per specific field. |
+request| 
+       The institution manager approves only one proposal per specific field. |
 | F-005       | Sustav šalje obavijesti korisnicima o ažuriranjima u njihovoj blizini.                      | Visok     | Povratne informacije korisnika | Korisnici primaju obavijesti unutar 1 minute od relevantnog ažuriranja za njihovu lokaciju.                 
 
 # Ostali zahtjevi
