@@ -67,8 +67,47 @@
 * Interests: A quality project that has undergone testing.
 
 # Actors
-A-1 **Unregistered user** (initiator) can:
+A-1 **An unregistered user** (initiator) can:
 * Register in the system as a researcher or the institution leader. (F-001)
+
+A-2 **Researchers** (initiator) can:
+* Log in to the system. (F-001)
+* Join the desired institution by sending a request to the institution leader. (F-003)
+* Create and enter a project proposal into the system. (F-004)
+* Work on a specific task in the project.
+* Become a team leader. 
+* See an overview of the personal expenses incurred while working on their part of the project task.
+* Receive notifications related to tasks from the project manager (team leader). (F-006)
+
+A-3 **Project manager** (initiator) can:
+* Form a team of seven researchers by sending requests to join them. (F-005)
+* Assign specific tasks to team members. (F-007)
+* Track task statuses and project progress in real time.
+* Monitor project costs.
+* Inform team members about changes and project status. (F-006)
+
+A-4 **The institution leader** (initiator) can:
+* Log in to the system. (F-001)
+* Create their own institution using the appropriate form. (F-002)
+* Approve or reject the project proposal sent by the resereacher.
+* If he accpets the project proposal, he declares the researcher who sent the proposal as the team leader.
+* Record the total overview of the costs achieved by working on the project assignment.
+
+A-5 **Quality assurance engineer** can:
+* Conduct testing for developed models and AI algorithms.  (F-009)
+
+A-6 **IT system administrator** can:
+* Create a report of total project costs in the form of a PDF document. (F-010)
+* Set up and maintain user accounts and roles.
+
+A-7 **External base of research work** can: 
+* Based on the result of the project, give an insight into similar works using the appropriate ones API.  (F-011)
+
+
+
+
+
+
 
 
 
