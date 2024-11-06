@@ -45,6 +45,10 @@ obrasca vratio na osnovni tijek.
 
 ---
 
+#UC
+
+---
+
 ### UC1 - Registration
 * **Main Actor:** Unregistered User
 * **Goal:** Create a user account
@@ -258,7 +262,8 @@ obrasca vratio na osnovni tijek.
 * **Description of Basic Flow:**
 
 > 1. Leader selects "view all expenses"  
-> 2. All team expenses are displayed  
+> 2. All team expenses are displayed along with two buttons: "Generate" and "Print"
+> 3. "Generate" to create a PDF of the expenses and "Print" to print the expenses.
 
 ---
 
@@ -269,19 +274,28 @@ obrasca vratio na osnovni tijek.
 * **Precondition:** Team has members
 * **Description of Basic Flow:**
 
-> 1. Leader selects "create task"  
-> 2. In the menu, leader selects the person to assign it to  
+> 1. Leader selects "new task"  option.   
+> 2. A form for creating a new task appears.
+> 3. The project manager enters: task name, task description.
+> 4. To complete the form project leader selects the "Assign" option, which displays the team members. 
+> 5. By choosing a team member, the task is assigned to that member.   
+> 6. After completing the form, the project leader selects "Finish Creating Task" option.
+
+* **Description of Possible Deviations:**  
+> 3.a Entered data is incorrect (there is an empty field)  
+> 1. System notifies user of the error, and the user remains on the task creation form.  
+> 2. User re-enters data.  
 
 ---
 
 ### UC18 - Sending Notifications to Team Members
-* **Main Actor:** Project Leader
+* **Main Actor:** Team Leader
 * **Goal:** Send notifications to team members
 * **Participants:** Team members, Database
 * **Precondition:** Team has members, user is the team leader
 * **Description of Basic Flow:**
 
-> 1. Project leader can view all team members  
+> 1. Team leader can view all team members  
 > 2. By selecting one or more members, the leader can choose to send a notification  
 
 ---
@@ -306,9 +320,8 @@ obrasca vratio na osnovni tijek.
 * **Description of Basic Flow:**
 
 > 1. QA sees models ready for testing  
-> 2. QA has
-
- the option to test the models  
+> 2. QA has the option to download models
+> 3. After testing, the QA sends a notification to the project manager indicating whether the model passed the testing or not.
 
 ---
 
@@ -319,8 +332,9 @@ obrasca vratio na osnovni tijek.
 * **Precondition:** None
 * **Description of Basic Flow:**
 
-> 1. User selects a project for which they would like to find similar works  
-> 2. Related works are displayed  
+> 1. User selects a project for which they would like to find similar works
+> 2. A search bar appears in which the researcher enters the title of a paper they wish to find similar papers for.   
+> 2. External databases are searched, and related papers are displayed. 
 
 ---
 
@@ -382,6 +396,21 @@ obrasca vratio na osnovni tijek.
 > 1. While reviewing an institution, the administrator has the option to delete that institution  
 
 ---
+
+### UC27 - Viewing All Institution Expenses
+* **Main Actor:** Institution Leader
+* **Goal:** View Institution expenses
+* **Participants:** Database
+* **Precondition:** Institution ha project that team with members
+* **Description of Basic Flow:**
+
+> 1. Leader selects "view all expenses"  
+> 2. All team expenses from all teams (from all projects) are displayed along with two buttons: "Generate" and "Print"
+> 3. "Generate" to create a PDF of the expenses and "Print" to print the expenses.
+
+---
+
+
 
 
 
