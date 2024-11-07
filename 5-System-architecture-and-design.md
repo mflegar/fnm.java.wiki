@@ -27,7 +27,7 @@ Označite primarni ključ i strani ključ.
 |                 |                      |                |
 
 ## Database diagram
-![slika](https://github.com/mflegar/fnm.java/blob/ap/image%20(7).png)
+![slika](https://github.com/mflegar/fnm.java/blob/ap/DatabaseDiagram.png)
 
 U ovom potpoglavlju potrebno je umetnuti dijagram baze podataka. Primarni i strani
 ključevi moraju biti označeni, a tablice povezane. Bazu podataka je potrebno normalizirati.
