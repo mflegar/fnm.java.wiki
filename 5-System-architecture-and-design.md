@@ -26,7 +26,7 @@ Označite primarni ključ i strani ključ.
 |                 |                      |                |
 |                 |                      |                |
 
-## Dijagram baze podataka
+## Database diagram
 ![slika](https://github.com/mflegar/fnm.java/blob/ap/image%20(7).png)
 
 U ovom potpoglavlju potrebno je umetnuti dijagram baze podataka. Primarni i strani
