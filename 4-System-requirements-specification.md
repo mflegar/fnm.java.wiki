@@ -69,7 +69,7 @@ obrasca vratio na osnovni tijek.
 ---
 
 ### UC2 - Login
-* **Main Actor:** Unregistered User
+* **Main Actor:** Registered User
 * **Goal:** Log into their account
 * **Participants:** Database
 * **Precondition:** User is registered
