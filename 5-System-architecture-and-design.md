@@ -52,74 +52,7 @@ Tools and Frameworks:
 * PostgreSQL database: To store user data, information about institutions, projects and costs.
 * Documentation: GitHub wiki for application documentation.
 * Application files: Code version on GitHub for version control.
-Client-server architecture diagram:
-                +-------------------+
-                |                   |
-                |      User         |
-                |                   |
-                |-------------------|
-                        |
-                        | HTTP/HTTPS
-                        |
-                +-------------------+
-                |      Frontend     |
-                |      (React)      |
-                +-------------------+
-                        |
-                        | REST API / WebSockets
-                        |
-                +-------------------+
-                |      Backend      |
-                |     (Spring)      |
-                +-------------------+
-                        |
-                        | Database Queries
-                        |
-                +-------------------+
-                |   Database        |
-                |   (PostgreSql)    |
-                +-------------------+
 
-Main components of our application:
-
-+--------------------------------------------------+
-|                     Frontend                     |
-|--------------------------------------------------|
-|    UI component for registration/login           |
-|    UI component for project management           |
-|    UI component for notifications                |
-|    UI component for research paper search        |
-+--------------------------------------------------+
-                        |
-                        |
-                  +--------------------+
-                  |      Backend       |
-                  |--------------------|
-                  | authentication     |
-                  | project management |
-                  | notification system|
-                  | expense management |
-                  +--------------------+
-                        |
-                        |
-                  +--------------------+
-                  |     Database       |
-                  |--------------------|
-                  | users              |
-                  | institutions       |
-                  | projects           |
-                  | expenses           |
-                  +--------------------+
-
-
-
-+-------------------+          +------------------+          +--------------------+
-|       View        |          |    Controller    |          |       Model        |
-|-------------------|          |------------------|          |--------------------|
-| HTML / EJS /      | <-------> | Request         | <------->| Database access    |
-| React component   |          | handling         |          | Users, Projects,   |
-|                   |          | model invocation |          | Expenses           |
-+-------------------+          +------------------+          +--------------------+
 
 # Baza podataka
 
