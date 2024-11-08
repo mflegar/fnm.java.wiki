@@ -410,6 +410,18 @@ obrasca vratio na osnovni tijek.
 
 ---
 
+### UC28 - Finishing Active Tasks
+* **Main Actor:** Researcher
+* **Goal:** Finish Task
+* **Participants:** Database
+* **Precondition:** Researcher has an active task
+* **Description of Basic Flow:**
+
+> 1. Active tasks are visible to the researcher  
+> 2. Researcher has the option to mark the task as completed 
+> 3. The task is moved to completed tasks  
+
+---
 
 
 
