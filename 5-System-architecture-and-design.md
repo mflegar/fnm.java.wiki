@@ -10,14 +10,18 @@ datotečni sustav, grafičko sučelje)
 * organizaciju aplikacije (npr. slojevi frontend i backend, MVC arhitektura)
 
 
-1 The architecture we have chosen for our application is a client-server architecture. There is several reasons for our choice:
+1 The architecture we have chosen for our application is a client-server architecture. There are several reasons for our choice:
+
 **Supporting multiple user roles**: The client-server architecture allows different users, in our case: researchers, project managers, institution leaders, administrators, to access the application and its functions at different levels.
+
 **Data security**: Since the application includes sensitive data (e.g., expenses), it is important for our server to centralize access control.
+
 **Modularity and scalability**: This architecture allows easy scaling of application components, such as adding new functionalities or increasing the number of users.
 
 2 System organization from the highest level of abstraction
 
 A high level of abstraction includes the following components:
+
 **Client**: User devices (e.g. computers, tablets, mobile phones) with browsers that access the application via the Internet.
 **Server**: The backend part that processes client requests, communicates with the database, and executes business logic. Here will be a server-side application which is responsible for data management, authentication, authorization and sending notifications.
 **Database**: Centralized data repository in which information about users, institutions, projects, costs, etc. is kept.
