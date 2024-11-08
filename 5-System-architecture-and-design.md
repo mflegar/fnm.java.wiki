@@ -52,6 +52,7 @@ Tools and Frameworks:
 * PostgreSQL database: To store user data, information about institutions, projects and costs.
 * Documentation: GitHub wiki for application documentation.
 * Application files: Code version on GitHub for version control.
+![slika](https://github.com/mflegar/fnm.java/blob/ap/ClientServer.jpg?raw=true)
 
 
 # Baza podataka
