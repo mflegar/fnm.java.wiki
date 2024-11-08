@@ -7,127 +7,6 @@ Preporuka:
 ## 1. Visokorazinski dijagram obrazaca uporabe cijelog sustava
 | Prikazuje najvažnije funkcionalnosti sustava iz perspektive krajnjih korisnika.
 | Slika sustava - osnova za razumijevanje glavnih ciljeva projekta.
-## 2. dijagram obrazaca uporabe za ključne funkcionalnosti
-| detaljnije dijagrame koji se odnose na specifične funkcionalnosti, poput procesa prijave korisnika, upravljanja podacima, …  obrade transakcija.
-| U ranoij fazama projekta, važno je jasno definirati koje su osnovne funkcionalnosti sustava, omogućava preciznije planiranje  razvoj i podijele funkcionalnosti na manje zadatke.
-## 3. dijagram obrazaca uporabe za korisničke role
-| Identificira glavne korisničke aktore i njihove interakcije sa sustavom.
-| definira različitih vrsta korisnika i funkcionalnosti koje su im potrebne
-| Osigurava bolje razumjevanje prioritete i specifične potrebe različitih grupa korisnika.
-## 4. dijagram obrazaca uporabe za osnovne poslovne procese
-| prikazuje kako sustav podržava osnovne poslovne procese organizacije.
-## 5. dijagram obrazaca uporabe za kritične sustave i integracije
-| interakcije sustava s vanjskim sustavima ili integracijama
-
-Svaki obrazac je potrebno razraditi prema donjem predlošku. Ukoliko u nekom koraku može doći do odstupanja,
-potrebno je to odstupanje opisati i po mogućnosti ponuditi rješenje kojim bi se tijek
-obrasca vratio na osnovni tijek.
-
-### UC broj obrasca - ime obrasca
-* Glavni sudionik: <sudionik>
-* Cilj: <cilj>
-* Sudionici: <sudionici>
-* Preduvjet: <preduvjet>
-* Opis osnovnog tijeka:
-
-> 1. opis korak jedan (_ referenca na funkcijski zahtjev_  _F-001)_
-> 2. opis korak dva
-> 3. opis korak tri
-> 4. opis korak četiri (_F-022.1)_
-> 5. opis korak pet
-
-• Opis mogućih odstupanja:
-> 1. <opis rješenja mogućeg  scenarija korak 1>
-> 2. <opis rješenja mogućeg  scenarija korak 2>
-> 2. b <opis mogućeg  scenarija odstupanja u koraku 2>
-> 3. a <opis mogućeg  scenarija odstupanja u koraku 3>
-#UC
-
----
-
-#UC
-
----
-
-### UC1 - Registration
-* **Main Actor:** Unregistered User
-* **Goal:** Create a user account
-* **Participants:** Database
-* **Precondition:** None
-* **Description of Basic Flow:**
-
-> 1. Unregistered user selects the registration option  
-> 2. User enters required information  
-> 3. User chooses to register as a researcher or institution manager  
-> 4. User receives a notification of successful registration  
-
-* **Description of Possible Deviations:**  
-> 2.a Entered information is already in use or invalid (e.g., username taken, invalid email)  
-> 1. System notifies user of the error and keeps them on the registration page  
-> 2. User re-enters information  
-
----
-
-### UC2 - Login
-* **Main Actor:** Registered User
-* **Goal:** Log into their account
-* **Participants:** Database
-* **Precondition:** User is registered
-* **Description of Basic Flow:**
-
-> 1. User enters username and password  
-> 2. System confirms data accuracy  
-> 3. User gains access to their account  
-
-* **Description of Possible Deviations:**  
-> 2.a Entered data is incorrect  
-> 1. System notifies user of the error and keeps them on the login page  
-> 2. User re-enters data  
-
----
-
-### UC3 - Creating an Institution
-* **Main Actor:** Institution Manager
-* **Goal:** Create an institution
-* **Participants:** IT Administrator, Database
-* **Precondition:** User is logged in as an institution manager
-* **Description of Basic Flow:**
-
-> 1. Institution manager selects "create institution"  
-> 2. Manager enters required information  
-> 3. System administrator approves or denies institution creation  
-
-* **Description of Possible Deviations:**  
-> 2.a Entered data is incorrect (e.g., already in use)  
-> 1. System notifies user of the error  
-> 2. User re-enters data  
-
----
-
-### UC4 - Joining an Institution
-* **Main Actor:** Researcher
-* **Goal:** Join an institution
-* **Participants:** Institution Manager, Database
-* **Precondition:** User is logged in as a researcher, and an institution manager exists
-* **Description of Basic Flow:**
-
-> 1. Researcher selects the option to join an institution  
-> 2. Researcher selects the institution they wish to join  
-> 3. System sends a join request to the institution manager  
-
----
-
-### UC5 - Approving Institution Membership
-* **Main Actor:** Institution Manager
-* **Goal:** Approve or deny a researcher’s request to join the institution
-* **Participants:** Researcher who submitted the join request
-* **Precondition:** User is logged in as an institution manager, researcher has submitted a request
-* **Description of Basic Flow:**
-
-> 1. Institution manager receives a notification about a new join request, with options to accept or deny  
-> 2. Institution manager accepts or denies the request  
-> 3. If accepted, researcher becomes a member of the institution  
-
 ---
 
 ### UC6 - Proposing an Idea
@@ -168,18 +47,6 @@ obrasca vratio na osnovni tijek.
 > 2. Leader enters team name and additional information  
 > 3. Leader selects "researchers of the institution" (all institution researchers are displayed)  
 > 4. Leader sends requests to researchers to join the team  
-
----
-
-### UC9 - Joining a Team
-* **Main Actor:** Researcher
-* **Goal:** Join a team
-* **Participants:** Database
-* **Precondition:** User is logged in as a researcher, and has received an invitation to join a team
-* **Description of Basic Flow:**
-
-> 1. Researcher selects "accept" or "decline" on the team invitation  
-
 ---
 
 ### UC10 - Uploading a Model
@@ -251,20 +118,6 @@ obrasca vratio na osnovni tijek.
 
 > 1. Researcher selects "completed tasks"  
 > 2. Researcher can see completed tasks; clicking on them shows all task details  
-
----
-
-### UC16 - Viewing All Project Expenses
-* **Main Actor:** Project Leader
-* **Goal:** View team expenses
-* **Participants:** Database
-* **Precondition:** The team has members
-* **Description of Basic Flow:**
-
-> 1. Leader selects "view all expenses"  
-> 2. All team expenses are displayed along with two buttons: "Generate" and "Print"
-> 3. "Generate" to create a PDF of the expenses and "Print" to print the expenses.
-
 ---
 
 ### UC17 - Assigning Tasks
@@ -297,19 +150,6 @@ obrasca vratio na osnovni tijek.
 
 > 1. Team leader can view all team members  
 > 2. By selecting one or more members, the leader can choose to send a notification  
-
----
-
-### UC19 - Sending Notifications to Institution Members
-* **Main Actor:** Institution Manager
-* **Goal:** Send notifications to institution members
-* **Participants:** Institution members, Database
-* **Precondition:** Institution has members, user is logged in as institution manager
-* **Description of Basic Flow:**
-
-> 1. Institution manager can view all institution members  
-> 2. By selecting one or more members, manager sends a notification  
-
 ---
 
 ### UC20 - Testing a Model
@@ -325,17 +165,74 @@ obrasca vratio na osnovni tijek.
 
 ---
 
-### UC21 - Finding Related Works
-* **Main Actor:** User
-* **Goal:** Find related works
-* **Participants:** Database, External Database
-* **Precondition:** None
+### UC28 - Finishing Active Tasks
+* **Main Actor:** Researcher
+* **Goal:** Finish Task
+* **Participants:** Database
+* **Precondition:** Researcher has an active task
 * **Description of Basic Flow:**
 
-> 1. User selects a project for which they would like to find similar works
-> 2. A search bar appears in which the researcher enters the title of a paper they wish to find similar papers for.   
-> 2. External databases are searched, and related papers are displayed. 
+> 1. Active tasks are visible to the researcher  
+> 2. Researcher has the option to mark the task as completed 
+> 3. The task is moved to completed tasks  
 
+## 2. dijagram obrazaca uporabe za ključne funkcionalnosti
+| detaljnije dijagrame koji se odnose na specifične funkcionalnosti, poput procesa prijave korisnika, upravljanja podacima, …  obrade transakcija.
+| U ranoij fazama projekta, važno je jasno definirati koje su osnovne funkcionalnosti sustava, omogućava preciznije planiranje  razvoj i podijele funkcionalnosti na manje zadatke.
+
+---
+
+### UC3 - Creating an Institution
+* **Main Actor:** Institution Manager
+* **Goal:** Create an institution
+* **Participants:** IT Administrator, Database
+* **Precondition:** User is logged in as an institution manager
+* **Description of Basic Flow:**
+
+> 1. Institution manager selects "create institution"  
+> 2. Manager enters required information  
+> 3. System administrator approves or denies institution creation  
+
+* **Description of Possible Deviations:**  
+> 2.a Entered data is incorrect (e.g., already in use)  
+> 1. System notifies user of the error  
+> 2. User re-enters data  
+
+---
+
+### UC4 - Joining an Institution
+* **Main Actor:** Researcher
+* **Goal:** Join an institution
+* **Participants:** Institution Manager, Database
+* **Precondition:** User is logged in as a researcher, and an institution manager exists
+* **Description of Basic Flow:**
+
+> 1. Researcher selects the option to join an institution  
+> 2. Researcher selects the institution they wish to join  
+> 3. System sends a join request to the institution manager  
+
+---
+
+### UC5 - Approving Institution Membership
+* **Main Actor:** Institution Manager
+* **Goal:** Approve or deny a researcher’s request to join the institution
+* **Participants:** Researcher who submitted the join request
+* **Precondition:** User is logged in as an institution manager, researcher has submitted a request
+* **Description of Basic Flow:**
+
+> 1. Institution manager receives a notification about a new join request, with options to accept or deny  
+> 2. Institution manager accepts or denies the request  
+> 3. If accepted, researcher becomes a member of the institution  
+---
+
+### UC9 - Joining a Team
+* **Main Actor:** Researcher
+* **Goal:** Join a team
+* **Participants:** Database
+* **Precondition:** User is logged in as a researcher, and has received an invitation to join a team
+* **Description of Basic Flow:**
+
+> 1. Researcher selects "accept" or "decline" on the team invitation  
 ---
 
 ### UC22 - Approving Institution Creation
@@ -395,6 +292,35 @@ obrasca vratio na osnovni tijek.
 
 > 1. While reviewing an institution, the administrator has the option to delete that institution  
 
+## 3. dijagram obrazaca uporabe za korisničke role
+| Identificira glavne korisničke aktore i njihove interakcije sa sustavom.
+| definira različitih vrsta korisnika i funkcionalnosti koje su im potrebne
+| Osigurava bolje razumjevanje prioritete i specifične potrebe različitih grupa korisnika.
+## 4. dijagram obrazaca uporabe za osnovne poslovne procese
+| prikazuje kako sustav podržava osnovne poslovne procese organizacije.
+---
+
+### UC16 - Viewing All Project Expenses
+* **Main Actor:** Project Leader
+* **Goal:** View team expenses
+* **Participants:** Database
+* **Precondition:** The team has members
+* **Description of Basic Flow:**
+
+> 1. Leader selects "view all expenses"  
+> 2. All team expenses are displayed along with two buttons: "Generate" and "Print"
+> 3. "Generate" to create a PDF of the expenses and "Print" to print the expenses.
+---
+
+### UC19 - Sending Notifications to Institution Members
+* **Main Actor:** Institution Manager
+* **Goal:** Send notifications to institution members
+* **Participants:** Institution members, Database
+* **Precondition:** Institution has members, user is logged in as institution manager
+* **Description of Basic Flow:**
+
+> 1. Institution manager can view all institution members  
+> 2. By selecting one or more members, manager sends a notification  
 ---
 
 ### UC27 - Viewing All Institution Expenses
@@ -408,18 +334,103 @@ obrasca vratio na osnovni tijek.
 > 2. All team expenses from all teams (from all projects) are displayed along with two buttons: "Generate" and "Print"
 > 3. "Generate" to create a PDF of the expenses and "Print" to print the expenses.
 
+
+## 5. dijagram obrazaca uporabe za kritične sustave i integracije
+| interakcije sustava s vanjskim sustavima ili integracijama
+
 ---
 
-### UC28 - Finishing Active Tasks
-* **Main Actor:** Researcher
-* **Goal:** Finish Task
+### UC1 - Registration
+* **Main Actor:** Unregistered User
+* **Goal:** Create a user account
 * **Participants:** Database
-* **Precondition:** Researcher has an active task
+* **Precondition:** None
 * **Description of Basic Flow:**
 
-> 1. Active tasks are visible to the researcher  
-> 2. Researcher has the option to mark the task as completed 
-> 3. The task is moved to completed tasks  
+> 1. Unregistered user selects the registration option  
+> 2. User enters required information  
+> 3. User chooses to register as a researcher or institution manager  
+> 4. User receives a notification of successful registration  
+
+* **Description of Possible Deviations:**  
+> 2.a Entered information is already in use or invalid (e.g., username taken, invalid email)  
+> 1. System notifies user of the error and keeps them on the registration page  
+> 2. User re-enters information  
+
+---
+
+### UC2 - Login
+* **Main Actor:** Registered User
+* **Goal:** Log into their account
+* **Participants:** Database
+* **Precondition:** User is registered
+* **Description of Basic Flow:**
+
+> 1. User enters username and password  
+> 2. System confirms data accuracy  
+> 3. User gains access to their account  
+
+* **Description of Possible Deviations:**  
+> 2.a Entered data is incorrect  
+> 1. System notifies user of the error and keeps them on the login page  
+> 2. User re-enters data  
+---
+
+### UC21 - Finding Related Works
+* **Main Actor:** User
+* **Goal:** Find related works
+* **Participants:** Database, External Database
+* **Precondition:** None
+* **Description of Basic Flow:**
+
+> 1. User selects a project for which they would like to find similar works
+> 2. A search bar appears in which the researcher enters the title of a paper they wish to find similar papers for.   
+> 2. External databases are searched, and related papers are displayed. 
+
+Svaki obrazac je potrebno razraditi prema donjem predlošku. Ukoliko u nekom koraku može doći do odstupanja,
+potrebno je to odstupanje opisati i po mogućnosti ponuditi rješenje kojim bi se tijek
+obrasca vratio na osnovni tijek.
+
+### UC broj obrasca - ime obrasca
+* Glavni sudionik: <sudionik>
+* Cilj: <cilj>
+* Sudionici: <sudionici>
+* Preduvjet: <preduvjet>
+* Opis osnovnog tijeka:
+
+> 1. opis korak jedan (_ referenca na funkcijski zahtjev_  _F-001)_
+> 2. opis korak dva
+> 3. opis korak tri
+> 4. opis korak četiri (_F-022.1)_
+> 5. opis korak pet
+
+• Opis mogućih odstupanja:
+> 1. <opis rješenja mogućeg  scenarija korak 1>
+> 2. <opis rješenja mogućeg  scenarija korak 2>
+> 2. b <opis mogućeg  scenarija odstupanja u koraku 2>
+> 3. a <opis mogućeg  scenarija odstupanja u koraku 3>
+#UC
+
+---
+
+#UC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ---
 
