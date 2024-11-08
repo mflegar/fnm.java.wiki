@@ -19,12 +19,96 @@ Svaku tablicu je potrebno opisati po zadanom predlošku. Lijevo se nalazi točno
 u bazi podataka, u sredini se nalazi tip podataka, a desno se nalazi opis varijable.
 Označite primarni ključ i strani ključ.
 
-### Ime tablice
-| Atribut         | Tip podatka          | Opis varijable |
-| :-------------  |:---------------------|:-----          |
-| IDKorisnik      | INT                  | Jedinstveni identifikator |
-|                 |                      |                |
-|                 |                      |                |
+### user
+
+The `user` table contains all essential information about application users. It includes attributes such as user ID, email, role, name, and surname. This entity has a One-to-Many relationship with the `expense` entity via `userID`, a One-to-Many relationship with the `task` entity via `userID`, and a One-to-Many relationship with the `project_proposal` entity via `userID`.
+
+| attribute         | Type of Data          | variable description           |
+| :-------------    | :---------------------| :------------------------------|
+| **userID**           | INT                   | unique user identifier         |
+| email             | VARCHAR               | user email                     |
+| role              | VARCHAR               | user role                      |
+| name              | VARCHAR               | user name                      |
+| surname           | VARCHAR               | user surname                   |
+
+---
+
+### institution
+
+The `institution` table contains information about institutions associated with users. It includes attributes such as institution ID, institution name, and website link. This entity has a One-to-Many relationship with the `user` entity via `userID`.
+
+| attribute         | Type of Data | variable description                            |
+| :---------------- | :----------- | :---------------------------------------------- |
+| **institutionID**  | INT          | unique institution identifier                   |
+| name              | VARCHAR      | name of the institution                         |
+| link              | VARCHAR      | link to the website of the institution          |
+| _userID_           | INT (FK)     | reference to the unique identifier of a user    |
+
+---
+
+### joins
+
+The `joins` table links users to institutions, representing relationships between them. It contains the attributes `userID` and `institutionID`, which are foreign keys referring to the `user` and `institution` tables.
+
+| attribute       | Type of Data | variable description                            |
+| :-------------- | :----------- | :---------------------------------------------- |
+| _userID_       | INT (FK)     | reference to the unique identifier of a user    |
+| _institutionID_   | INT (FK)     | reference to the unique identifier of an institution |
+
+---
+
+### expense
+
+The `expense` table records expenses associated with users and projects. It includes attributes such as `expenseID`, `description`, `cost`, `userID`, and `projectID`. Each expense is linked to a specific user and project.
+
+| attribute       | Type of Data | variable description                            |
+| :-------------- | :----------- | :---------------------------------------------- |
+|**expenseID**     | INT          | unique expense identifier                       |
+| description     | VARCHAR      | description of the expense                      |
+| cost            | DECIMAL      | cost of the expense                             |
+| _userID_         | INT (FK)     | reference to the unique identifier of a user    |
+| _projectID_    | INT (FK)     | reference to the unique identifier of a project |
+
+---
+
+### project
+
+The `project` table describes projects in the system. It includes attributes such as `projectID`, `name`, `start_time`, and `proposalID`. This entity has a One-to-Many relationship with the `task` entity via `projectID` and is related to `project_proposal` through `proposalID`.
+
+| attribute       | Type of Data | variable description                            |
+| :-------------- | :----------- | :---------------------------------------------- |
+| **projectID**     | INT          | unique project identifier                       |
+| name            | VARCHAR      | name of the project                             |
+| start_time      | DATETIME     | starting time of the project                    |
+| _proposalID_     | INT (FK)     | reference to the unique identifier of a proposal |
+
+---
+
+### task
+
+The `task` table describes tasks associated with projects and assigned to users. It includes attributes such as `taskID`, `projectID`, `description`, and `userID`.
+
+| attribute       | Type of Data | variable description                            |
+| :-------------- | :----------- | :---------------------------------------------- |
+| **taskID**     | INT          | unique task identifier                          |
+| _projectID_       | INT (FK)     | reference to the unique identifier of a project |
+| description     | VARCHAR      | description of the task                         |
+| _userID_       | INT (FK)     | reference to the unique identifier of a user    |
+
+---
+
+### project_proposal
+
+The `project_proposal` table describes proposals associated with projects and institutions. It includes attributes such as `proposalID`, `attachment`, `title`, `userID`, and `institutionID`. This entity represents project proposals and their association with specific users and institutions.
+
+| attribute       | Type of Data | variable description                            |
+| :-------------- | :----------- | :---------------------------------------------- |
+| **proposalID**    | INT          | unique proposal identifier                      |
+| attachment      | BLOB         | file attachment associated with the proposal    |
+| title           | VARCHAR      | title of the project proposal                   |
+| _userID_          | INT (FK)     | reference to the unique identifier of a user    |
+| _institutionID_ | INT (FK)     | reference to the unique identifier of an institution |
+
 
 ## Database diagram
 ![slika](https://github.com/mflegar/fnm.java/blob/ap/DatabaseDiagram.png)
