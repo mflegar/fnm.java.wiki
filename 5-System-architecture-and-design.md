@@ -54,6 +54,8 @@ Tools and Frameworks:
 * Application files: Code version on GitHub for version control.
 
 ![slika](https://github.com/mflegar/fnm.java/blob/ap/ClientServer.jpg?raw=true)
+![slika](https://github.com/mflegar/fnm.java/blob/ap/MainComponents.jpg?raw=true)
+![slika](https://github.com/mflegar/fnm.java/blob/ap/MVC.jpg?raw=true)
 
 
 # Baza podataka
