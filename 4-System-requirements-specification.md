@@ -439,11 +439,11 @@ obrasca vratio na osnovni tijek.
 
 # Dijagrami obrazaca uporabe
 
-![slika](https://github.com/user-attachments/assets/06373a8f-4be6-47a2-b3c0-4069c75ac22c)
-![slika](https://github.com/user-attachments/assets/038e803a-6a6c-497f-8c32-3a390e2831fd)
-![slika](https://github.com/user-attachments/assets/8620ebef-2e68-4b89-8e70-04143252cb33)
-![slika](https://github.com/user-attachments/assets/856d1195-e679-4225-b8ff-8bac67580df4)
-![slika](https://github.com/user-attachments/assets/e36fd7f8-2e5d-42d6-9ccf-65927324c520)
+![users_ucd](https://github.com/user-attachments/assets/ff4b9d27-f3c7-4b2f-8d61-48bba4d130b1)
+![researcher_ucd](https://github.com/user-attachments/assets/f67a42b3-02f1-448c-80eb-aba519476ce2)
+![rojectleader_ucd](https://github.com/user-attachments/assets/d6b3dea4-4ee6-43d1-9984-79f0117fbd3d)
+![institutionmanager_ucd](https://github.com/user-attachments/assets/ceee15b7-f7d9-4529-9d2d-891c9ef407bd)
+![admin_i_qa_ucd](https://github.com/user-attachments/assets/ea790117-898e-4017-96d4-b335e8a2bdb8)
 
 
 # Sekvencijski dijagrami
