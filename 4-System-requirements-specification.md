@@ -447,6 +447,13 @@ obrasca vratio na osnovni tijek.
 
 
 # Sekvencijski dijagrami
+# Use Case 11 - Entering Expenses
+
+The **Researcher** begins the process by initiating the entry of a new expense. The **Server** responds by providing an expense form to the **Researcher**, which includes fields for entering the expense value and description. The **Researcher** then fills in the value and description of the expense. Once the details are entered, the **Server** processes the data and saves the new expense entry into the database. After saving the new expense, the **Server** ensures that the updated list of the **Researcher's** expenses is retained for future reference. Finally, the **Server** retrieves the full list of all expenses and displays them to the **Researcher** for review.
+
+
+![sd_UC11EnteringExpenses](https://github.com/user-attachments/assets/1406faf6-86d0-404d-ab4e-7e1b2ccf21b7)
+
 
 
 # Provjera uključenosti ključnih funkcionalnosti u obrasce uporabe
