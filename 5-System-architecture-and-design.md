@@ -15,7 +15,7 @@ We chose the **client-server architecture** for our application to achieve a cle
 
 ![Slika1](https://github.com/user-attachments/assets/55ddce62-3a4c-4250-8817-03980411868e)
 
-## Explanation of the architecure's graph: 
+### Explanation of the architecure's graph: 
 
 **USER**:
 
@@ -24,8 +24,8 @@ We chose the **client-server architecture** for our application to achieve a cle
 
 **FRONTEND (CLIENT)**:
 
-* The FRONTEND (or CLIENT) is responsible for rendering the user interface. It receives HTTP requests from the user and is responsible for displaying 
-  data, interacting with the backend, and managing the user experience. Communication from the frontend to the backend would be done using REST API, 
+* The FRONTEND (or CLIENT) is responsible for rendering the user interface. It receives **HTTP** requests from the user and is responsible for displaying 
+  data, interacting with the backend, and managing the user experience. Communication from the frontend to the backend would be done using **REST API**, 
   which provide a way for the frontend to request and send data.
 
 **BACKEND**:
@@ -39,12 +39,21 @@ We chose the **client-server architecture** for our application to achieve a cle
 * The DATABASE stores the application's data. The backend interacts with the database to retrieve, store, and update data as needed, using database 
   queries.
 
-**Data Flow**:
+### **Data Flow**:
 
 The flow begins with the **USER** interacting with the frontend through HTTP/HTTPS.
 The **FRONTEND** sends requests to the backend via REST API, asking for data or submitting information.
 The **BACKEND** processes the request, performs necessary logic, and may need to fetch or update data in the database.
 Finally, the **DATABASE** responds to the backend with the requested data or acknowledgment of data changes. The backend then sends the appropriate response back to the frontend, which updates the user interface accordingly.
+
+### **Main components of subsystems**
+
+![Slika3](https://github.com/user-attachments/assets/ed010365-7b07-4a4b-ad0a-fcabb78caff3)
+
+
+
+
+
 
 
 
