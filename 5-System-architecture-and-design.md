@@ -10,56 +10,8 @@ datotečni sustav, grafičko sučelje)
 * organizaciju aplikacije (npr. slojevi frontend i backend, MVC arhitektura)
 
 
-1 The architecture we have chosen for our application is a client-server architecture. There are several reasons for our choice:
 
-**Supporting multiple user roles**: The client-server architecture allows different users, in our case: researchers, project managers, institution leaders, administrators, to access the application and its functions at different levels.
 
-**Data security**: Since the application includes sensitive data (e.g., expenses), it is important for our server to centralize access control.
-
-**Modularity and scalability**: This architecture allows easy scaling of application components, such as adding new functionalities or increasing the number of users.
-
-2 System organization from the highest level of abstraction
-
-A high level of abstraction includes the following components:
-
-**Client**: User devices (e.g. computers, tablets, mobile phones) with browsers that access the application via the Internet.
-**Server**: The backend part that processes client requests, communicates with the database, and executes business logic. Here will be a server-side application which is responsible for data management, authentication, authorization and sending notifications.
-**Database**: Centralized data repository in which information about users, institutions, projects, costs, etc. is kept.
-
-3 Application organization
-For organizing the application, we are going to use the MVC (Model-View-Controller) architecture on the backend side, as it ensures a good separation of business logic, data access, and presentation. The application will consist of the following layers:
-
-* **Frontend**: We are going to use React platform for creating frontend. Here, users will view their data, receive notifications, and send requests to the server.
-* **Backend**: The server is divided into three main parts according to the MVC model:
-1 Model: Defines the data structure and connects to the database.
-2 View: Dynamic views in EJS (Embedded JavaScript) or similar technology, allowing data to be displayed on the page.
-3 Controller: The business logic that processes client requests, interacts with models, and responds to the client with the appropriate view or status.
-
-4 As for subsystems, in our case, we could divide them into the following components:
-
-* **Authentication and Authorization**: Includes registration, login, and user rights management using OAuth2 or another protocol.
-* **Project Management**: Opening new projects, task assignment, progress tracking, and result testing.
-* **Communication and Notifications**: Notification system between users (e.g., notifications for request approvals, task assignments).
-* **Cost Management and Reporting**: Managing project expenses, with the option to export cost data to PDF format.
-* **External Database Search**: Connecting with arXiv or PubMed databases to search for research papers.
-
-5 Hardware and Software Requirements
-
-* **Client-Side Requirements**: The application must be responsive and optimized for use across various devices (desktops, tablets, mobile phones).
-* Tools and Frameworks:
-1 **Backend**: Node.js with Express.
-2 **Frontend:** HTML, CSS, JavaScript (React).
-3 **Database**:PostgreSQL.
-4 **Authentication**: OAuth2 for secure access to the application.
-
-6 The data repository consists of:
-* **PostgreSQL database**: To store user data, information about institutions, projects and costs.
-* **Documentation**: GitHub wiki for application documentation.
-* **Application files**: Code version on GitHub for version control.
-
-![slika](https://github.com/mflegar/fnm.java/blob/ap/ClientServer.jpg?raw=true)
-![slika](https://github.com/mflegar/fnm.java/blob/ap/MainComponents.jpg?raw=true)
-![slika](https://github.com/mflegar/fnm.java/blob/ap/MVC.jpg?raw=true)
 
 
 # Baza podataka
