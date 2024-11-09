@@ -15,7 +15,7 @@ We chose the **client-server architecture** for our application to achieve a cle
 
 ![Slika1](https://github.com/user-attachments/assets/55ddce62-3a4c-4250-8817-03980411868e)
 
-##Explanation of the architecure's graph: 
+## Explanation of the architecure's graph: 
 
 **USER**:
 
