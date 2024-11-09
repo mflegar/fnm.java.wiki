@@ -46,16 +46,17 @@ The **FRONTEND** sends requests to the backend via REST API, asking for data or 
 The **BACKEND** processes the request, performs necessary logic, and may need to fetch or update data in the database.
 Finally, the **DATABASE** responds to the backend with the requested data or acknowledgment of data changes. The backend then sends the appropriate response back to the frontend, which updates the user interface accordingly.
 
-### **Main components of subsystems**
+### **Main components of subsystems:**
 
 ![Slika3](https://github.com/user-attachments/assets/ed010365-7b07-4a4b-ad0a-fcabb78caff3)
 
+### MVC:
 
+In our application, we are going to use _**MVC**_ concept.
 
+A characteristic of the MVC is the independent development of individual parts of the application, which results in simpler testing as well as simple development and addition of new properties to the system.
 
-
-
-
+![MVC](https://github.com/user-attachments/assets/c89e34bd-af86-43f4-bbbd-416239035343)
 
 ### Technologies:
 
