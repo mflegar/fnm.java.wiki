@@ -11,7 +11,7 @@ datotečni sustav, grafičko sučelje)
 
 # System Architecture
 
-We chose the **client-server architecture** for our application to achieve a clear division of responsibilities: the client (React) handles the presentation layer, while the server (Spring) manages the business logic and data access. 
+We chose the **client-server architecture** for our application to achieve a clear division of responsibilities: _**the client (React)**_ handles the presentation layer, while _**the server (Spring)**_ manages the business logic and data access. 
 
 ![Slika1](https://github.com/user-attachments/assets/55ddce62-3a4c-4250-8817-03980411868e)
 
