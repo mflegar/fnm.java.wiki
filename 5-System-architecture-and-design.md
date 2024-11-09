@@ -58,6 +58,12 @@ A characteristic of the MVC is the independent development of individual parts o
 
 ![MVC](https://github.com/user-attachments/assets/c89e34bd-af86-43f4-bbbd-416239035343)
 
+_**The model**_ is the central component of the system. It represents dynamic data structures, independent of the user interface. It directly manages data, logic and rules of the application. Receives input data from the controller.
+
+_**View**_ represents data display.
+
+_**Controller**_ receives inputs and adjusts them for passing to model and view. It manages user requests and, based on them, performs further interaction with other system elements.
+
 ### Technologies:
 
 In our application we are going to use:
