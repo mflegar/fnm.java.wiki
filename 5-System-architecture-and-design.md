@@ -13,7 +13,28 @@ datotečni sustav, grafičko sučelje)
 
 We chose the **client-server architecture** for our application to achieve a clear division of responsibilities: the client (React) handles the presentation layer, while the server (Spring) manages the business logic and data access. 
 
-![Slika1](https://github.com/user-attachments/assets/c960d33b-b6b9-4d2f-831f-b1c098ac4755)
+![Slika1](https://github.com/user-attachments/assets/55ddce62-3a4c-4250-8817-03980411868e)
+##Explanation of the architecure's graph: 
+**USER**:
+* The process starts with the USER, who interacts with the system via a browser or mobile app.
+  They send requests using HTTP/HTTPS to the frontend, which represents the user interface.
+**FRONTEND (CLIENT)**:
+* The FRONTEND (or CLIENT) is responsible for rendering the user interface. It receives HTTP requests from the user and is responsible for displaying 
+  data, interacting with the backend, and managing the user experience. Communication from the frontend to the backend would be done using REST API, 
+  which provide a way for the frontend to request and send data.
+**BACKEND**:
+* The BACKEND (server-side) is responsible for handling the business logic, processing requests from the frontend, and ensuring the system works  
+  correctly. The backend handles requests from the frontend and performs operations such as authentication, data processing, or any other business- 
+  related tasks.
+**DATABASE**:
+* The DATABASE stores the application's data. The backend interacts with the database to retrieve, store, and update data as needed, using database 
+  queries.
+
+In our application we are going to use:
+1 _**React**_ technology for frontend
+2 _**Spring**_ framework for backend
+3 _**PostgreSQL**_ for database
+
 
 # Baza podataka
 
