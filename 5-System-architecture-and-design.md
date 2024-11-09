@@ -41,10 +41,10 @@ We chose the **client-server architecture** for our application to achieve a cle
 
 **Data Flow**:
 
-The flow begins with the **USER** interacting with the FRONTEND through HTTP/HTTPS.
-The **FRONTEND** sends requests to the BACKEND via REST API, asking for data or submitting information.
-The **BACKEND** processes the request, performs necessary logic, and may need to fetch or update data in the DATABASE.
-Finally, the **DATABASE** responds to the BACKEND with the requested data or acknowledgment of data changes. The BACKEND then sends the appropriate response back to the FRONTEND, which updates the user interface accordingly.
+The flow begins with the **USER** interacting with the frontend through HTTP/HTTPS.
+The **FRONTEND** sends requests to the backend via REST API, asking for data or submitting information.
+The **BACKEND** processes the request, performs necessary logic, and may need to fetch or update data in the database.
+Finally, the **DATABASE** responds to the backend with the requested data or acknowledgment of data changes. The backend then sends the appropriate response back to the frontend, which updates the user interface accordingly.
 
 
 
