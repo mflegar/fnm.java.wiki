@@ -32,15 +32,17 @@ We chose the **client-server architecture** for our application to achieve a cle
 * The BACKEND (server-side) is responsible for handling the business logic, processing requests from the frontend, and ensuring the system works  
   correctly. The backend handles requests from the frontend and performs operations such as authentication, data processing, or any other business- 
   related tasks.
+
 **DATABASE**:
 
 * The DATABASE stores the application's data. The backend interacts with the database to retrieve, store, and update data as needed, using database 
   queries.
 
 In our application we are going to use:
-1 _**React**_ technology for frontend
-2 _**Spring**_ framework for backend
-3 _**PostgreSQL**_ for database
+
+1  _**React**_ technology for frontend
+2  _**Spring**_ framework for backend
+3  _**PostgreSQL**_ for database
 
 
 # Baza podataka
