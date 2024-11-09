@@ -447,12 +447,6 @@ obrasca vratio na osnovni tijek.
 
 
 # Sekvencijski dijagrami
-###Sequence Diagram for Functional requirements 1,2,3 and 4
-![SequenceDiagram1](https://github.com/user-attachments/assets/2055be24-a140-4c6f-b0b3-82648ba11ea7)
-###Sequence Diagram for Functional requirements 6,7 and 8
-![SequenceDiagram2](https://github.com/user-attachments/assets/6c701703-9693-4dd4-9ac2-5cb85d10f6b8)
-
-
 
 
 # Provjera uključenosti ključnih funkcionalnosti u obrasce uporabe
