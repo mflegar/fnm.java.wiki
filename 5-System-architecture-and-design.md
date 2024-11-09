@@ -21,6 +21,7 @@ We chose the **client-server architecture** for our application to achieve a cle
 
 * The process starts with the USER, who interacts with the system via a browser or mobile app.
   They send requests using HTTP/HTTPS to the frontend, which represents the user interface.
+
 **FRONTEND (CLIENT)**:
 
 * The FRONTEND (or CLIENT) is responsible for rendering the user interface. It receives HTTP requests from the user and is responsible for displaying 
@@ -38,11 +39,24 @@ We chose the **client-server architecture** for our application to achieve a cle
 * The DATABASE stores the application's data. The backend interacts with the database to retrieve, store, and update data as needed, using database 
   queries.
 
+**Data Flow**:
+
+The flow begins with the **USER** interacting with the FRONTEND through HTTP/HTTPS.
+The **FRONTEND** sends requests to the BACKEND via REST API, asking for data or submitting information.
+The **BACKEND** processes the request, performs necessary logic, and may need to fetch or update data in the DATABASE.
+Finally, the **DATABASE** responds to the BACKEND with the requested data or acknowledgment of data changes. The BACKEND then sends the appropriate response back to the FRONTEND, which updates the user interface accordingly.
+
+
+
+### Technologies:
+
 In our application we are going to use:
 
-1  _**React**_ technology for frontend
-2  _**Spring**_ framework for backend
-3  _**PostgreSQL**_ for database
+* _**React**_ technology for frontend
+* _**Spring**_ framework for backend
+* _**PostgreSQL**_ for database
+
+
 
 
 # Baza podataka
