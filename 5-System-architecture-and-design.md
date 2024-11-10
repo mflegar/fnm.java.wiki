@@ -177,6 +177,8 @@ The `project_proposal` table describes proposals associated with projects and in
 
 
 ## Database diagram
+![image (8)](https://github.com/user-attachments/assets/98258226-3b3b-4d66-88ba-a63794e394a4)
+
 ![slika](https://github.com/mflegar/fnm.java/blob/ap/DatabaseDiagram.png)
 
 U ovom potpoglavlju potrebno je umetnuti dijagram baze podataka. Primarni i strani
