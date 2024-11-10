@@ -9,7 +9,7 @@ zašto ste baš odabrali takvu arhitekturu)
 datotečni sustav, grafičko sučelje)
 * organizaciju aplikacije (npr. slojevi frontend i backend, MVC arhitektura)
 
-# System Architecture
+# System architecture
 
 We chose the **client-server architecture** for our application to achieve a clear division of responsibilities: _**the client (React)**_ handles the presentation layer, while _**the server (Spring)**_ manages the business logic and data access. 
 
@@ -75,7 +75,7 @@ In our application we are going to use:
 
 
 
-# Baza podataka
+# Database
 
 Potrebno je opisati koju vrstu i implementaciju baze podataka ste odabrali, glavne
 komponente od kojih se sastoji i slično.
