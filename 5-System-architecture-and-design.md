@@ -1,14 +1,3 @@
-_dio 1. revizije_
-
-Potrebno je opisati stil arhitekture te identificirati: podsustave, preslikavanje na
-radnu platformu, spremišta podataka, mrežne protokole, globalni upravljački tok i sklopovskoprogramske
-zahtjeve. Po točkama razraditi i popratiti odgovarajućim skicama:
-*  izbor arhitekture temeljem principa oblikovanja pokazanih na predavanjima (objasniti
-zašto ste baš odabrali takvu arhitekturu)
-*  organizaciju sustava s najviše razine apstrakcije (npr. klijent-poslužitelj, baza podataka,
-datotečni sustav, grafičko sučelje)
-* organizaciju aplikacije (npr. slojevi frontend i backend, MVC arhitektura)
-
 # System architecture
 
 We chose the **client-server architecture** for our application to achieve a clear division of responsibilities: _**the client (React)**_ handles the presentation layer, while _**the server (Spring)**_ manages the business logic and data access. 
