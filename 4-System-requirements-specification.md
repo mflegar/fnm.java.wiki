@@ -456,7 +456,7 @@ If the form is correctly filled out, the web application saves the proposal to t
 If the form is incomplete or contains errors, the web application displays an error message prompting the **Researcher** to correct the form and try again. This sequence ensures that only valid project proposals are saved and sent to the **Institution manager** for further review.
 
 
-![Sekvencijski_UC6](https://github.com/user-attachments/assets/6b337165-9d2f-4ed9-9431-15221e646a15)
+![Sekvencijski_UC6](https://github.com/user-attachments/assets/da7563dc-f5e0-4057-ba16-eae9a8987d4b)
 
 
 # Use Case 11 - Entering expenses
@@ -475,8 +475,7 @@ The process begins when the **Project leader** selects the option to create a ne
 Once the task form is correctly filled out, the **Project leader** clicks the option to assign the task. The web application then retrieves the list of **Team members** from the database and displays them. The **Project leader** selects a **Team member** to assign the task to, and the web application saves the task assignment. A confirmation message is shown to the Project leader, and the selected **Team member** is notified of the newly assigned task. This sequence ensures that task assignments are properly validated, saved, and communicated to the relevant **Team member**.
 
 
-![Sekvencijski_UC17](https://github.com/user-attachments/assets/aa8512c4-8bab-455b-bbc9-3b14165311b6)
-
+![Sekvencijski_UC17](https://github.com/user-attachments/assets/e7872924-3e7c-4200-b354-fe77d03f6c26)
 
 # Provjera uključenosti ključnih funkcionalnosti u obrasce uporabe
 | za prikazane obrasce uporabe tablično navedite koje funkcionalne zahtjeve obuhvaćaju 
