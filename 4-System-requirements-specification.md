@@ -447,13 +447,35 @@ obrasca vratio na osnovni tijek.
 
 
 # Sekvencijski dijagrami
-# Use Case 11 - Entering Expenses
+
+# Use Case 6 - Proposing an idea
+
+The process enables a **Researcher** to submit a project proposal to an institution through a web application.
+The process begins when the **Researcher** selects the institution icon, prompting the web application to display a list of options. After choosing an institution, the **Researcher** initiates the project proposal by selecting the option to propose a project, which displays a proposal form for the **Researcher** to fill out. Once the form is completed, the **Researcher** submits it through the application.
+If the form is correctly filled out, the web application saves the proposal to the database and then sends it to the **Institution manager**. The institution manager receives a confirmation message indicating that the proposal was successfully received.
+If the form is incomplete or contains errors, the web application displays an error message prompting the **Researcher** to correct the form and try again. This sequence ensures that only valid project proposals are saved and sent to the **Institution manager** for further review.
+
+
+![Sekvencijski_UC6](https://github.com/user-attachments/assets/6b337165-9d2f-4ed9-9431-15221e646a15)
+
+
+# Use Case 11 - Entering expenses
 
 The **Researcher** begins the process by initiating the entry of a new expense. The **Server** responds by providing an expense form to the **Researcher**, which includes fields for entering the expense value and description. The **Researcher** then fills in the value and description of the expense. Once the details are entered, the **Server** processes the data and saves the new expense entry into the database. After saving the new expense, the **Server** ensures that the updated list of the **Researcher's** expenses is retained for future reference. Finally, the **Server** retrieves the full list of all expenses and displays them to the **Researcher** for review.
 
 
 ![sd_UC11EnteringExpenses](https://github.com/user-attachments/assets/1406faf6-86d0-404d-ab4e-7e1b2ccf21b7)
 
+
+# Use Case 17 - Assigning tasks
+
+Assigning Tasks allows a **Project leader** to assign tasks to **Team members** through a web application.
+
+The process begins when the **Project leader** selects the option to create a new task. This prompts the web application to display a task form. The **Project leader** then enters task details, such as the name and description. The web application validates the input data. If the form is invalid, an error message is displayed, and the **Project leader** is prompted to correct the information. This loop continues until valid data is provided.
+Once the task form is correctly filled out, the **Project leader** clicks the option to assign the task. The web application then retrieves the list of **Team members** from the database and displays them. The **Project leader** selects a **Team member** to assign the task to, and the web application saves the task assignment. A confirmation message is shown to the Project leader, and the selected **Team member** is notified of the newly assigned task. This sequence ensures that task assignments are properly validated, saved, and communicated to the relevant **Team member**.
+
+
+![Sekvencijski_UC17](https://github.com/user-attachments/assets/aa8512c4-8bab-455b-bbc9-3b14165311b6)
 
 
 # Provjera uključenosti ključnih funkcionalnosti u obrasce uporabe
