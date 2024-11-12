@@ -463,7 +463,8 @@ If the form is incomplete or contains errors, the web application displays an er
 
 The **Researcher** begins the process by initiating the entry of a new expense. The **Server** responds by providing an expense form to the **Researcher**, which includes fields for entering the expense value and description. The **Researcher** then fills in the value and description of the expense. Once the details are entered, the **Server** processes the data and saves the new expense entry into the database. After saving the new expense, the **Server** ensures that the updated list of the **Researcher's** expenses is retained for future reference. Finally, the **Server** retrieves the full list of all expenses and displays them to the **Researcher** for review.
 
-![sd_UC11EnteringExpenses](https://https://github.com/user-attachments/assets/bfff31cd-de7d-44b8-ad48-7625372b0c86)
+![UC11-Enteringexpense](https://github.com/user-attachments/assets/9456166b-2aa0-4bc9-abee-1b57ad9c3c6d)
+
 
 
 # Use Case 17 - Assigning tasks
