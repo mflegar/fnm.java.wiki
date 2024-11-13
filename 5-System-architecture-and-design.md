@@ -66,14 +66,9 @@ In our application we are going to use:
 
 # Database
 
-Potrebno je opisati koju vrstu i implementaciju baze podataka ste odabrali, glavne
-komponente od kojih se sastoji i slično.
 
-## Opis tablica
-Svaku tablicu je potrebno opisati po zadanom predlošku. Lijevo se nalazi točno ime varijable
-u bazi podataka, u sredini se nalazi tip podataka, a desno se nalazi opis varijable.
-Označite primarni ključ i strani ključ.
 
+## Database description 
 ### user
 
 The `user` table contains all essential information about application users. It includes attributes such as user ID, email, role, name, and surname. This entity has a One-to-Many relationship with the `expense` entity via `userID`, a One-to-Many relationship with the `task` entity via `userID`, and a One-to-Many relationship with the `project_proposal` entity via `userID`.
@@ -170,53 +165,39 @@ The `project_proposal` table describes proposals associated with projects and in
 
 ![slika](https://github.com/mflegar/fnm.java/blob/ap/DatabaseDiagram.png)
 
-U ovom potpoglavlju potrebno je umetnuti dijagram baze podataka. Primarni i strani
-ključevi moraju biti označeni, a tablice povezane. Bazu podataka je potrebno normalizirati.
-Podsjetite se kolegija ”Baze podataka”.
 
+# Class Diagram
 
-#Dijagram razreda
+It is necessary to provide a class diagram with an accompanying description. For clarity, the diagram can be split into multiple parts, but they must be grouped according to similar levels of abstraction and related functionalities.
 
-Potrebno je priložiti dijagram razreda s pripadajućim opisom. Zbog preglednosti je
-moguće dijagram razlomiti na više njih, ali moraju biti grupirani prema sličnim razinama
-apstrakcije i srodnim funkcionalnostima.
+## Part 1 of the Revision
 
-_dio 1. revizije_
+In the first project submission, you need to provide a fully developed class diagram related to the generic functionality of the system. Other functionalities should be conceptually outlined in a diagram containing the following components: class names, method names and access types (e.g., public, protected), class attribute names, and the relationships between classes.
 
-Prilikom prve predaje projekta, potrebno je priloˇziti potpuno razraden dijagram razreda
-vezan uz generičku funkcionalnost sustava. Ostale funkcionalnosti trebaju biti
-idejno razrađene u dijagramu sa sljedećim komponentama: nazivi razreda, nazivi metoda
-i vrste pristupa metodama (npr. javni, zaštićeni), nazivi atributa razreda, veze i
-odnosi između razreda.
+## Part 2 of the Revision
 
-_dio 2. revizije_
+In the second project submission, the class diagram and descriptions must match the actual state of implementation.
 
-Prilikom druge predaje projekta dijagram razreda i opisi moraju odgovarati stvarnom
-stanju implementacije
+---
 
-# Dijagram stanja
+# State Diagram
 
-_dio 2. revizije_
+## Part 2 of the Revision
 
-Potrebno je priložiti dijagram stanja i opisati ga. Dovoljan je jedan dijagram stanja
-koji prikazuje značajan dio funkcionalnosti sustava. Na primjer, stanja korisničkog
-sučelja i tijek korištenja neke ključne funkcionalnosti jesu značajan dio sustava, a registracija
-i prijava nisu.
+A state diagram must be included along with its description. A single state diagram showing a significant part of the system’s functionality is sufficient. For example, states of the user interface and the flow of a key system functionality would be significant, while registration and login processes are not.
 
-# Dijagram aktivnosti
+---
 
-_dio 2. revizije_
+# Activity Diagram
 
-Potrebno je priložiti dijagram aktivnosti s pripadajućim opisom. Dijagram aktivnosti
-treba prikazivati značajan dio sustava.
+## Part 2 of the Revision
 
-# Dijagram komponenti
+An activity diagram with an accompanying description must be provided. The activity diagram should illustrate a significant part of the system.
 
-_dio 2. revizije_
+---
 
-Potrebno je priložiti dijagram komponenti s pripadajućim opisom. Dijagram komponenti
-treba prikazivati strukturu cijele aplikacije.
+# Component Diagram
 
+## Part 2 of the Revision
 
-
-
+A component diagram with an accompanying description must be provided. The component diagram should show the structure of the entire application.
