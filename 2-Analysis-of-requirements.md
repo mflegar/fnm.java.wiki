@@ -38,15 +38,15 @@
 * Interests: Easy and quick access to collaboration tools and a straightforward project overview.
 
 
-**Project Leader**
+**Team leader**
 * Role: Responsible for assigning tasks within the team.
 * Interests: Simple and practical overview of the project and tasks assigned in real-time and potential costs.
 
-**Quality Assurance Engineers**
+**Quality assurance engineers**
 * Role: Testing models and AI algorithms of the project.
 * Interests: Reliable testing tools.
 
-**System Administrator**
+**System administrator**
 * Role: Maintains the application.
 * Interests: Application security and performance improvement.
 
@@ -54,7 +54,7 @@
 * Role: Provide funding for the project.
 * Interests: Monitoring project costs and results.
 
-**External Research Databases**
+**External research databases**
 * Role: Provide insight into relevant research papers.
 * Interests: Proper connection to the database and access to content important for the project.
 
@@ -62,7 +62,7 @@
 * Role: The team developing the application.
 * Interests: Clear tasks.
 
-**End Users**
+**End users**
 * Role: Individuals who use the results obtained from the project.
 * Interests: A quality project that has undergone testing.
 
