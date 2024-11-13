@@ -68,38 +68,38 @@
 
 # Actors
 A-1 **An unregistered user** (initiator) can:
-* Register in the system as a researcher or the institution leader. (F-001)
+> Register in the system as a researcher or the institution leader. (F-001)
 
 A-2 **Researchers** (initiator) can:
-* Log in to the system. (F-001)
-* Join the desired institution by sending a request to the institution leader. (F-002)
-* Create and enter a project proposal into the system. (F-003)
-* Work on a specific task in the project.
-* See an overview of the personal expenses incurred while working on their part of the project task. (F-007)
-* Receive notifications related to tasks from the team leader. (F-005)
+> Log in to the system. (F-001)
+ Join the desired institution by sending a request to the institution leader. (F-002)
+ Create and enter a project proposal into the system. (F-003)
+ Work on a specific task in the project.
+ See an overview of the personal expenses incurred while working on their part of the project task. (F-007)
+ Receive notifications related to tasks from the team leader. (F-005)
 
 A-3 **Team leader** (initiator) can:
-* Form a team by sending requests to join them. (F-004)
-* Assign specific tasks to team members. (F-006)
-* Track task statuses and project progress in real time.
-* Monitor project costs. (F-007)
-* Inform team members about changes and project status. (F-005)
+> Form a team by sending requests to join them. (F-004)
+  Assign specific tasks to team members. (F-006)
+  Track task statuses and project progress in real time.
+  Monitor project costs. (F-007)
+  Inform team members about changes and project status. (F-005)
 
 A-4 **Institution leader** (initiator) can:
-* Log in to the system. (F-001)
-* Create their own institution using the appropriate form. (F-001)
-* Approve or reject the project proposal sent by the researcher. (F-003)
-* Record the total overview of the costs achieved by working on the project assignment. (F-007)
+> Log in to the system. (F-001)
+  Create their own institution using the appropriate form. (F-001)
+  Approve or reject the project proposal sent by the researcher. (F-003)
+  Record the total overview of the costs achieved by working on the project assignment. (F-007)
 
 A-5 **Quality assurance engineer** can:
-* Conduct testing for developed models and AI algorithms. 
+> Conduct testing for developed models and AI algorithms. 
 
 A-6 **System administrator** can:
-* Create a report of total project costs in the form of a PDF document. (F-008)
-* Set up and maintain user accounts and roles.
+> Create a report of total project costs in the form of a PDF document. (F-008)
+  Set up and maintain user accounts and roles.
 
 A-7 **External database of research work** can: 
-* Based on the result of the project, it gives an insight into similar works using the appropriate ones API.(F-009)
+> Based on the result of the project, it gives an insight into similar works using the appropriate ones API.(F-009)
 
 
 
