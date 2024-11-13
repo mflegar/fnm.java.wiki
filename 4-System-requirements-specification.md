@@ -1,13 +1,15 @@
+# Use Case Diagrams
 
-# Obrasci uporabe
+## Description of Use Cases
+Functional requirements should be elaborated in the form of use cases.
 
-## Opis obrazaca uporabe
-Funkcionalne zahtjeve razraditi u obliku obrazaca uporabe.
-Preporuka:
-## 1. Visokorazinski dijagram obrazaca uporabe cijelog sustava
-| Prikazuje najvažnije funkcionalnosti sustava iz perspektive krajnjih korisnika.
-| Slika sustava - osnova za razumijevanje glavnih ciljeva projekta.
+### Recommendation:
+
+## 1. High-Level Use Case Diagram of the Entire System
+- This diagram presents the key functionalities of the system from the perspective of end-users.
+- It serves as a "picture of the system"—the foundation for understanding the main goals of the project.
 ---
+
 
 ### UC6 - Proposing an Idea
 * **Main Actor:** Researcher
@@ -176,9 +178,11 @@ Preporuka:
 > 2. Researcher has the option to mark the task as completed 
 > 3. The task is moved to completed tasks  
 
-## 2. dijagram obrazaca uporabe za ključne funkcionalnosti
-| detaljnije dijagrame koji se odnose na specifične funkcionalnosti, poput procesa prijave korisnika, upravljanja podacima, …  obrade transakcija.
-| U ranoij fazama projekta, važno je jasno definirati koje su osnovne funkcionalnosti sustava, omogućava preciznije planiranje  razvoj i podijele funkcionalnosti na manje zadatke.
+## 2. Use Case Diagram for Key Functionalities
+- This includes more detailed diagrams related to specific functionalities, such as user login processes, data management, transaction processing, and so on.
+- In the early stages of the project, it is essential to clearly define the core functionalities of the system. This allows for more precise planning, development, and the division of functionalities into smaller tasks.
+---
+
 
 ---
 
@@ -291,14 +295,15 @@ Preporuka:
 * **Description of Basic Flow:**
 
 > 1. While reviewing an institution, the administrator has the option to delete that institution  
+## 3. Use Case Diagram for User Roles
+- Identifies the main user actors and their interactions with the system.
+- Defines different types of users and the functionalities they require.
+- Ensures a better understanding of priorities and the specific needs of different user groups.
 
-## 3. dijagram obrazaca uporabe za korisničke role
-| Identificira glavne korisničke aktore i njihove interakcije sa sustavom.
-| definira različitih vrsta korisnika i funkcionalnosti koje su im potrebne
-| Osigurava bolje razumjevanje prioritete i specifične potrebe različitih grupa korisnika.
-## 4. dijagram obrazaca uporabe za osnovne poslovne procese
-| prikazuje kako sustav podržava osnovne poslovne procese organizacije.
+## 4. Use Case Diagram for Core Business Processes
+- Shows how the system supports the organization’s core business processes.
 ---
+
 
 ### UC16 - Viewing All Project Expenses
 * **Main Actor:** Project Leader
@@ -335,9 +340,8 @@ Preporuka:
 > 3. "Generate" to create a PDF of the expenses and "Print" to print the expenses.
 
 
-## 5. dijagram obrazaca uporabe za kritične sustave i integracije
-| interakcije sustava s vanjskim sustavima ili integracijama
-
+## 5. Use Case Diagram for Critical Systems and Integrations
+- Interactions of the system with external systems or integrations.
 ---
 
 ### UC1 - Registration
@@ -387,33 +391,7 @@ Preporuka:
 > 2. A search bar appears in which the researcher enters the title of a paper they wish to find similar papers for.   
 > 2. External databases are searched, and related papers are displayed. 
 
-Svaki obrazac je potrebno razraditi prema donjem predlošku. Ukoliko u nekom koraku može doći do odstupanja,
-potrebno je to odstupanje opisati i po mogućnosti ponuditi rješenje kojim bi se tijek
-obrasca vratio na osnovni tijek.
-
-### UC broj obrasca - ime obrasca
-* Glavni sudionik: <sudionik>
-* Cilj: <cilj>
-* Sudionici: <sudionici>
-* Preduvjet: <preduvjet>
-* Opis osnovnog tijeka:
-
-> 1. opis korak jedan (_ referenca na funkcijski zahtjev_  _F-001)_
-> 2. opis korak dva
-> 3. opis korak tri
-> 4. opis korak četiri (_F-022.1)_
-> 5. opis korak pet
-
-• Opis mogućih odstupanja:
-> 1. <opis rješenja mogućeg  scenarija korak 1>
-> 2. <opis rješenja mogućeg  scenarija korak 2>
-> 2. b <opis mogućeg  scenarija odstupanja u koraku 2>
-> 3. a <opis mogućeg  scenarija odstupanja u koraku 3>
-#UC
-
 ---
-
-#UC
 
 
 
@@ -437,7 +415,7 @@ obrasca vratio na osnovni tijek.
 
 
 
-# Dijagrami obrazaca uporabe
+# Use Case Diagrams
 
 ![users_ucd](https://github.com/user-attachments/assets/ff4b9d27-f3c7-4b2f-8d61-48bba4d130b1)
 ![researcher_ucd](https://github.com/user-attachments/assets/f67a42b3-02f1-448c-80eb-aba519476ce2)
@@ -446,7 +424,7 @@ obrasca vratio na osnovni tijek.
 ![admin_i_qa_ucd](https://github.com/user-attachments/assets/ea790117-898e-4017-96d4-b335e8a2bdb8)
 
 
-# Sekvencijski dijagrami
+# Sequence Diagrams
 
 # Use Case 6 - Proposing an idea
 
@@ -477,5 +455,4 @@ Once the task form is correctly filled out, the **Project leader** clicks the op
 
 ![Sekvencijski_UC17](https://github.com/user-attachments/assets/e7872924-3e7c-4200-b354-fe77d03f6c26)
 
-# Provjera uključenosti ključnih funkcionalnosti u obrasce uporabe
-| za prikazane obrasce uporabe tablično navedite koje funkcionalne zahtjeve obuhvaćaju 
+
