@@ -53,6 +53,10 @@ An additional advantage of our application is its **enhanced monitoring**: team 
 
 Furthermore, **improved communication** is facilitated through **an integrated notification system** that ensures all team members are promptly informed about key project events, such as task updates or changes in project status. This streamlined communication keeps the team aligned and informed, enhancing collaboration and overall efficiency.
 
+## Adjustment of the solution
+As for the projects that researchers are working on, there is no special criterion, except that the topic is related to the field of artificial intelligence.
+
+
 ## Existing similar solutions
 As for other platforms, the most similar to our application would be _**Jira**_, _**Asana**_, _**Github**_  and _**LabArchives**_ which all offer basic task and project managment functionalities but are not intended just to the needs of research institutions focused on artificial intelligence nor offer integration with scientific paper databases or tools for testing AI algorithms. 
 > In the sequel, you can see an example related to the Jira platform.
@@ -61,9 +65,9 @@ As for other platforms, the most similar to our application would be _**Jira**_,
 ![Asana](https://gdm-catalog-fmapi-prod.imgix.net/ProductScreenshot/039b6ab3-761e-4ae8-91ee-cf5255f972fc.webp?auto=format&q=50)
 
 ## Potential audience 
-We believe that our application could primarily be useful to universities that have courses related to research, in order to more easily organize teams and follow the development of the project. Also, it can be useful to young startup investors in the field of artificial intelligence in order to ensure the quality of their algorithms at the very beginning of work. **The good thing is that we could adapt our application to different types of users,  from simpler to more complex.**
+We believe that our application could primarily be useful to universities that have courses related to research, in order to more easily organize teams and follow the development of the project. Also, it can be useful to young startup investors in the field of artificial intelligence in order to ensure the quality of their algorithms at the very beginning of work. 
 
 ## Future development opportunities
 With further development, we would certainly connect the application to additional relevant databases, except PubMed or arXiv database.
-Also, it would be good to enable the user to log in as a project manager (team leader), if he is one, when opening the system, not just to have the option to choose the role of institution manager (the institution leader) or researcher.
+Also, it would be good to enable the user to log in as a project manager (team leader), if he is one, when opening the system, not just to have the option to choose the role of the institution leader or the researcher.
 
