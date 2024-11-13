@@ -129,7 +129,7 @@ The `project` table describes projects in the system. It includes attributes suc
 | :-------------- | :----------- | :---------------------------------------------- |
 | **projectID**     | INT          | unique project identifier                       |
 | name            | VARCHAR      | name of the project                             |
-| start_time      | DATETIME     | starting time of the project                    |
+| startTime       | TIMESTAMP     | starting time of the project                    |
 | _proposalID_     | INT (FK)     | reference to the unique identifier of a proposal |
 
 ---
