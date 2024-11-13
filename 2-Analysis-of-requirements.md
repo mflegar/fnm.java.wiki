@@ -72,11 +72,11 @@ A-1 **An unregistered user** (initiator) can:
 
 A-2 **Researchers** (initiator) can:
 > Log in to the system. (F-001)
- Join the desired institution by sending a request to the institution leader. (F-002)
- Create and enter a project proposal into the system. (F-003)
- Work on a specific task in the project.
- See an overview of the personal expenses incurred while working on their part of the project task. (F-007)
- Receive notifications related to tasks from the team leader. (F-005)
+  Join the desired institution by sending a request to the institution leader. (F-002)
+  Create and enter a project proposal into the system. (F-003)
+  Work on a specific task in the project.
+  See an overview of the personal expenses incurred while working on their part of the project task. (F-007)
+  Receive notifications related to tasks from the team leader. (F-005)
 
 A-3 **Team leader** (initiator) can:
 > Form a team by sending requests to join them. (F-004)
