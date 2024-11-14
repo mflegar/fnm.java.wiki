@@ -1,38 +1,35 @@
 ## Description of the architecture
-We chose the **client-server architecture** for our application to achieve a clear division of responsibilities: _**the client (React)**_ handles the presentation layer, while _**the server (Spring)**_ manages the business logic and data access. 
+We chose the **client-server architecture** for our application to achieve a clear division of responsibilities: _**the client **_  which handles the presentation layer and _**the server**_ that manages the business logic and data access. 
 
-![Slika1](https://github.com/user-attachments/assets/55ddce62-3a4c-4250-8817-03980411868e)
+![Architecture](https://github.com/user-attachments/assets/41615d65-9477-46e5-abaf-f8523391d7b3)
 
-**USER**:
-
-* The process starts with the USER, who interacts with the system via a browser or mobile app.
-  They send requests using HTTP/HTTPS to the frontend, which represents the user interface.
-
-**FRONTEND (CLIENT)**:
-
-* The FRONTEND (or CLIENT) is responsible for rendering the user interface. It receives **HTTP** requests from the user and is responsible for displaying 
-  data, interacting with the backend, and managing the user experience. Communication from the frontend to the backend would be done using **REST API**, 
-  which provide a way for the frontend to request and send data.
-
-**BACKEND**:
-
-* The BACKEND (server-side) is responsible for handling the business logic, processing requests from the frontend, and ensuring the system works  
-  correctly. The backend handles requests from the frontend and performs operations such as authentication, data processing, or any other business- 
-  related tasks.
-
-**DATABASE**:
-
-* The DATABASE stores the application's data. The backend interacts with the database to retrieve, store, and update data as needed, using database 
-  queries.
-
-### **Data Flow**:
-
-The flow begins with the **USER** interacting with the frontend through HTTP/HTTPS.
+### **Information flow**:  
+Infromation flow begins with the **USER** who interacts with the frontend through HTTP/HTTPS.
 The **FRONTEND** sends requests to the backend via REST API, asking for data or submitting information.
 The **BACKEND** processes the request, performs necessary logic, and may need to fetch or update data in the database.
 Finally, the **DATABASE** responds to the backend with the requested data or acknowledgment of data changes. The backend then sends the appropriate response back to the frontend, which updates the user interface accordingly.
 
-### **Main components of subsystems:**
+### **Network protocols**:
+1 **HTTP**:
+In our system, we use **HTTP** as the main network protocol for communication between the client (frontend) and server (backend) part of the application.  It is suitable for the classic client-server model, where the client sends requests and the server responds with the requested information or operation status.
+2 **REST API**:
+REST API is used to establish communication between frontend and backend components. It is an architectural style for designing HTTP-based web services. The choice of the REST API is based on its ease of use, scalability and the ability to work with different HTTP methods (GET, POST, PUT, DELETE) that enable data manipulation in the system.
+
+### **Description of layers**:
+
+* The **FRONTEND** (or CLIENT) is responsible for rendering the user interface. It receives **HTTP** requests from the user and is responsible for displaying 
+  data, interacting with the backend, and managing the user experience. Communication from the frontend to the backend is done using **REST API**, 
+  which provide a way for the frontend to request and send data. 
+> Technology: _**React**_
+
+* The **BACKEND** (or SERVER-SIDE) is responsible for handling the business logic, processing requests from the frontend, and ensuring the system works  
+  correctly. The backend handles requests from the frontend and performs operations such as authentication, data processing, or any other business- 
+  related tasks.
+> Technology: _**Spring**_
+
+* The **DATABASE** stores the application's data. The backend interacts with the database to retrieve, store, and update data as needed, using database 
+  queries.
+> Technology: _**PostgreSQL**_
 
 ![Slika3](https://github.com/user-attachments/assets/ed010365-7b07-4a4b-ad0a-fcabb78caff3)
 
@@ -49,17 +46,6 @@ _**The model**_ is the central component of the system. It represents dynamic da
 _**View**_ represents data display.
 
 _**Controller**_ receives inputs and adjusts them for passing to model and view. It manages user requests and, based on them, performs further interaction with other system elements.
-
-### Technologies:
-
-In our application we are going to use:
-
-* _**React**_ technology for frontend
-* _**Spring**_ framework for backend
-* _**PostgreSQL**_ for database
-
-
-
 
 # Database
 
