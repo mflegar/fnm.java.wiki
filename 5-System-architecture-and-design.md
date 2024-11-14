@@ -1,5 +1,5 @@
 ## Description of the architecture
-We chose the **client-server architecture** for our application to achieve a clear division of responsibilities: _**the client **_  which handles the presentation layer and _**the server**_ that manages the business logic and data access. 
+We chose the **client-server architecture** for our application to achieve a clear division of responsibilities: _**the client**_  which handles the presentation layer and _**the server**_ that manages the business logic and data access. 
 
 ![Architecture](https://github.com/user-attachments/assets/41615d65-9477-46e5-abaf-f8523391d7b3)
 
