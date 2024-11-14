@@ -163,7 +163,8 @@ The `project_proposal` table describes proposals associated with projects and in
 ## Database diagram
 ![image (8)](https://github.com/user-attachments/assets/98258226-3b3b-4d66-88ba-a63794e394a4)
 
-![slika](https://github.com/mflegar/fnm.java/blob/ap/DatabaseDiagram.png)
+![image (9)](https://github.com/user-attachments/assets/3351f943-6fe1-46a1-b949-7ad8464a83af)
+
 
 
 # Class Diagram
