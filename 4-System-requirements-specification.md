@@ -351,14 +351,18 @@ Functional requirements should be elaborated in the form of use cases.
 * **Precondition:** None
 * **Description of Basic Flow:**
 
-> 1. Unregistered user selects the registration option  
-> 2. User enters required information  
-> 3. User chooses to register as a researcher or institution manager  
+> 1. An unregistered user selects "Sign in with GitHub"  
+> 2. The user enters the required information to sign in with GitHub 
+> 3. The user fills out a form where they enter their role (institution manager or researcher), name and surname  
 > 4. User receives a notification of successful registration  
 
 * **Description of Possible Deviations:**  
-> 2.a Entered information is already in use or invalid (e.g., username taken, invalid email)  
-> 1. System notifies user of the error and keeps them on the registration page  
+> 2.a Entered information is already in use or invalid    
+> 1. System notifies user of the error and keeps them on the same page  
+> 2. User re-enters information  
+
+> 3.a Entered information is already in use or invalid    
+> 1. System notifies user of the error and keeps them on the same page  
 > 2. User re-enters information  
 
 ---
@@ -370,8 +374,8 @@ Functional requirements should be elaborated in the form of use cases.
 * **Precondition:** User is registered
 * **Description of Basic Flow:**
 
-> 1. User enters username and password  
-> 2. System confirms data accuracy  
+> 1. A registered user selects "Sign in with GitHub"  
+> 2. The user enters the required information to sign in with GitHub  
 > 3. User gains access to their account  
 
 * **Description of Possible Deviations:**  
