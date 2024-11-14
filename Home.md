@@ -1,18 +1,18 @@
 # Software Engineering - Fall 2024
 
-## University of Zagreb
+### University of Zagreb
 ![unizg-logo](https://github.com/user-attachments/assets/5dd1ae07-751a-43ea-9d67-2f92105a0983)
 
 
 
-## Faculty of Electrical Engineering and Computing
+### Faculty of Electrical Engineering and Computing
 ![FER_logo](https://github.com/user-attachments/assets/af72c73b-cb29-421b-b670-7c98fbe8d4ea)
 
 
 
 ### AI Research Lab Management - _AIReLM_
 
-**Team:** 
+## **Team:** 
 ### Frontend
 
 - **Marko Flegar - _team lead_**
