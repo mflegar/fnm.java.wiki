@@ -10,6 +10,7 @@ Functional requirements should be elaborated in the form of use cases.
 - It serves as a "picture of the system"—the foundation for understanding the main goals of the project.
 ---
 
+![1  High-Level Use Case Diagram of the Entire System](https://github.com/user-attachments/assets/a81b198a-8d70-4173-8d02-971d1e6cad91)
 
 ### UC6 - Proposing an Idea
 * **Main Actor:** Researcher
@@ -23,18 +24,7 @@ Functional requirements should be elaborated in the form of use cases.
 > 3. A text field appears with options to attach files and a "send" button  
 > 4. By selecting "send," the proposal is sent to the institution manager  
 
----
 
-### UC7 - Accepting or Rejecting an Idea
-* **Main Actor:** Institution Manager
-* **Goal:** Approve or reject a project idea
-* **Participants:** Researcher who proposed the idea
-* **Precondition:** User is logged in as an institution manager, researcher has proposed an idea
-* **Description of Basic Flow:**
-
-> 1. Institution manager receives a notification about a new proposal with options to accept or reject, and a text field for feedback  
-> 2. Institution manager accepts or rejects the idea and sends a response  
-> 3. If accepted, the researcher becomes the project leader  
 
 ---
 
@@ -62,28 +52,7 @@ Functional requirements should be elaborated in the form of use cases.
 > 2. Leader selects "attach" and uploads files  
 > 3. Leader selects "submit for testing"  
 
----
-
-### UC11 - Entering an Expense
-* **Main Actor:** Researcher
-* **Goal:** Enter a new expense
-* **Participants:** Database
-* **Precondition:** User is logged in as a researcher
-* **Description of Basic Flow:**
-
-> 1. Researcher selects "enter new expense"  
-> 2. Researcher enters the value and description  
-
----
-
-### UC12 - Viewing Personal Expenses
-* **Main Actor:** Researcher
-* **Goal:** View personal expenses entered
-* **Participants:** Database
-* **Precondition:** User is logged in as a researcher
-* **Description of Basic Flow:**
-
-> 1. Researcher selects "view expenses"  
+ 
 
 ---
 
@@ -185,6 +154,7 @@ Functional requirements should be elaborated in the form of use cases.
 
 
 ---
+![2   Key Functionalities](https://github.com/user-attachments/assets/2a8c8d39-f2fa-486c-8f57-67f540a1e6eb)
 
 ### UC3 - Creating an Institution
 * **Main Actor:** Institution Manager
@@ -227,6 +197,19 @@ Functional requirements should be elaborated in the form of use cases.
 > 1. Institution manager receives a notification about a new join request, with options to accept or deny  
 > 2. Institution manager accepts or denies the request  
 > 3. If accepted, researcher becomes a member of the institution  
+
+---
+
+### UC7 - Accepting or Rejecting an Idea
+* **Main Actor:** Institution Manager
+* **Goal:** Approve or reject a project idea
+* **Participants:** Researcher who proposed the idea
+* **Precondition:** User is logged in as an institution manager, researcher has proposed an idea
+* **Description of Basic Flow:**
+
+> 1. Institution manager receives a notification about a new proposal with options to accept or reject, and a text field for feedback  
+> 2. Institution manager accepts or rejects the idea and sends a response  
+> 3. If accepted, the researcher becomes the project leader  
 ---
 
 ### UC9 - Joining a Team
@@ -295,14 +278,23 @@ Functional requirements should be elaborated in the form of use cases.
 * **Description of Basic Flow:**
 
 > 1. While reviewing an institution, the administrator has the option to delete that institution  
+
 ## 3. Use Case Diagram for User Roles
 - Identifies the main user actors and their interactions with the system.
 - Defines different types of users and the functionalities they require.
 - Ensures a better understanding of priorities and the specific needs of different user groups.
 
+![Functionalities of the Administrator and QA](https://github.com/user-attachments/assets/c5edb6e2-b978-4326-9637-e9074cfcc9be)
+![Functionalities of the Institution Manager](https://github.com/user-attachments/assets/88cec97d-0773-4f14-9bf1-628da199c27b)
+![Functionalities of the Project Leader](https://github.com/user-attachments/assets/8c4d60d9-d47f-4d9f-ab69-3e2077b52277)
+![Functionalities of the Researcher](https://github.com/user-attachments/assets/b419ad28-568a-470d-9ed7-8b0d865f65e9)
+![Users](https://github.com/user-attachments/assets/22aeb161-6ff7-4973-b71a-441fd6babd70)
+
+
 ## 4. Use Case Diagram for Core Business Processes
 - Shows how the system supports the organization’s core business processes.
 ---
+![4  Core Business Processes](https://github.com/user-attachments/assets/afc56d7a-ce37-434b-8923-de12029683c6)
 
 
 ### UC16 - Viewing All Project Expenses
@@ -339,10 +331,34 @@ Functional requirements should be elaborated in the form of use cases.
 > 2. All team expenses from all teams (from all projects) are displayed along with two buttons: "Generate" and "Print"
 > 3. "Generate" to create a PDF of the expenses and "Print" to print the expenses.
 
+---
+
+### UC11 - Entering an Expense
+* **Main Actor:** Researcher
+* **Goal:** Enter a new expense
+* **Participants:** Database
+* **Precondition:** User is logged in as a researcher
+* **Description of Basic Flow:**
+
+> 1. Researcher selects "enter new expense"  
+> 2. Researcher enters the value and description  
+
+---
+
+### UC12 - Viewing Personal Expenses
+* **Main Actor:** Researcher
+* **Goal:** View personal expenses entered
+* **Participants:** Database
+* **Precondition:** User is logged in as a researcher
+* **Description of Basic Flow:**
+
+> 1. Researcher selects "view expenses" 
 
 ## 5. Use Case Diagram for Critical Systems and Integrations
 - Interactions of the system with external systems or integrations.
 ---
+![5  Critical Systems and Integrations](https://github.com/user-attachments/assets/8ffaa081-a302-48ff-83b9-f681e71ff5c6)
+
 
 ### UC1 - Registration
 * **Main Actor:** Unregistered User
