@@ -54,7 +54,13 @@ An additional advantage of our application is its **enhanced monitoring**: team 
 Furthermore, **improved communication** is facilitated through **an integrated notification system** that ensures all team members are promptly informed about key project events, such as task updates or changes in project status. This streamlined communication keeps the team aligned and informed, enhancing collaboration and overall efficiency.
 
 ## Adjustment of the solution
-As for the projects that researchers are working on, there is no special criterion, except that the topic is related to the field of artificial intelligence.
+In future iterations, the application could be adjusted and expanded to better meet the evolving needs of AI research institutions. For instance, the platform could incorporate additional AI-specific project tracking tools, such as more granular metrics for algorithm performance, model accuracy, or data processing efficiency. This would help researchers track not only general project progress but also the technical aspects of AI model development.
+
+Another potential adjustment would be to enable more advanced integrations with a wider range of research databases beyond PubMed and arXiv, allowing researchers to access broader and more specialized resources. This would include automatic updates on new research papers or relevant datasets directly related to their ongoing projects.
+
+Further, expanding the notification system to include customizable alerts for specific project milestones or deadlines could improve time management and accountability within the research team. Additionally, future updates could add advanced data visualization tools to make it easier to interpret project progress, team contributions, and financial expenditures at a glance.
+
+Lastly, the platform could be adjusted to support internationalization, enabling multiple language options for global research teams and allowing for adaptable project management workflows based on regional requirements or institutional policies.
 
 
 ## Existing similar solutions
