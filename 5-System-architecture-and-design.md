@@ -142,7 +142,7 @@ The `task` table describes tasks associated with projects and assigned to users.
 | **taskID**     | INT          | unique task identifier                          |
 | _projectID_       | INT (FK)     | reference to the unique identifier of a project |
 | description     | VARCHAR      | description of the task                         |
-| _userID_       | INT (FK)     | reference to the unique identifier of a user    |
+| _actorID_       | INT (FK)     | reference to the unique identifier of a user    |
 
 ---
 
