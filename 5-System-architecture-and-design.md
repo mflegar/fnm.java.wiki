@@ -10,9 +10,10 @@ The **BACKEND** processes the request, performs necessary logic, and may need to
 Finally, the **DATABASE** responds to the backend with the requested data or acknowledgment of data changes. The backend then sends the appropriate response back to the frontend, which updates the user interface accordingly.
 
 ### **Network protocols**:
-1 **HTTP**:
+1  **HTTP**:
 In our system, we use **HTTP** as the main network protocol for communication between the client (frontend) and server (backend) part of the application.  It is suitable for the classic client-server model, where the client sends requests and the server responds with the requested information or operation status.
-2 **REST API**:
+
+2  **REST API**:
 REST API is used to establish communication between frontend and backend components. It is an architectural style for designing HTTP-based web services. The choice of the REST API is based on its ease of use, scalability and the ability to work with different HTTP methods (GET, POST, PUT, DELETE) that enable data manipulation in the system.
 
 ### **Description of layers**:
