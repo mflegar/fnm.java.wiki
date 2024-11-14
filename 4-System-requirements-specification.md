@@ -152,9 +152,9 @@ Functional requirements should be elaborated in the form of use cases.
 - In the early stages of the project, it is essential to clearly define the core functionalities of the system. This allows for more precise planning, development, and the division of functionalities into smaller tasks.
 ---
 
+![2   Key Functionalities](https://github.com/user-attachments/assets/2c24ab53-a454-4e20-a8b1-d0a7f2f55b88)
 
 ---
-![2   Key Functionalities](https://github.com/user-attachments/assets/2a8c8d39-f2fa-486c-8f57-67f540a1e6eb)
 
 ### UC3 - Creating an Institution
 * **Main Actor:** Institution Manager
@@ -435,13 +435,9 @@ Functional requirements should be elaborated in the form of use cases.
 
 
 
-# Use Case Diagrams
 
-![users_ucd](https://github.com/user-attachments/assets/ff4b9d27-f3c7-4b2f-8d61-48bba4d130b1)
-![researcher_ucd](https://github.com/user-attachments/assets/f67a42b3-02f1-448c-80eb-aba519476ce2)
-![rojectleader_ucd](https://github.com/user-attachments/assets/d6b3dea4-4ee6-43d1-9984-79f0117fbd3d)
-![institutionmanager_ucd](https://github.com/user-attachments/assets/ceee15b7-f7d9-4529-9d2d-891c9ef407bd)
-![admin_i_qa_ucd](https://github.com/user-attachments/assets/ea790117-898e-4017-96d4-b335e8a2bdb8)
+
+
 
 
 # Sequence Diagrams
