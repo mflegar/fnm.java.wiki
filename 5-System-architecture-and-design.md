@@ -1,5 +1,3 @@
-# System architecture
-
 ## Description of the architecture
 We chose the **client-server architecture** for our application to achieve a clear division of responsibilities: _**the client (React)**_ handles the presentation layer, while _**the server (Spring)**_ manages the business logic and data access. 
 
