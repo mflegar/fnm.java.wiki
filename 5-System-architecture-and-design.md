@@ -1,10 +1,9 @@
 # System architecture
 
+## Description of the architecture
 We chose the **client-server architecture** for our application to achieve a clear division of responsibilities: _**the client (React)**_ handles the presentation layer, while _**the server (Spring)**_ manages the business logic and data access. 
 
 ![Slika1](https://github.com/user-attachments/assets/55ddce62-3a4c-4250-8817-03980411868e)
-
-### Explanation of the architecure's graph: 
 
 **USER**:
 
@@ -161,9 +160,9 @@ The `project_proposal` table describes proposals associated with projects and in
 
 
 ## Database diagram
-![image (8)](https://github.com/user-attachments/assets/98258226-3b3b-4d66-88ba-a63794e394a4)
+![image (11)](https://github.com/user-attachments/assets/717d144e-0b8e-4298-9700-1954b9f2244b)
+![image (10)](https://github.com/user-attachments/assets/878399cc-fa99-4a36-8ef9-1e04d265bc3c)
 
-![image (9)](https://github.com/user-attachments/assets/3351f943-6fe1-46a1-b949-7ad8464a83af)
 
 
 
