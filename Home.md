@@ -1,30 +1,23 @@
 # Software Engineering - Fall 2024
 
-### University of Zagreb
-![unizg-logo](https://github.com/user-attachments/assets/5dd1ae07-751a-43ea-9d67-2f92105a0983)
+<!-- https://www.fer.unizg.hr/_pub/themes_static/fer2016/default/img/UniZg_logo.png -->
+## <img src="images/UNIZG.png" alt="UNIZG" align="right" height="32">University of Zagreb
 
-
-
-### Faculty of Electrical Engineering and Computing
-![FER_logo](https://github.com/user-attachments/assets/af72c73b-cb29-421b-b670-7c98fbe8d4ea)
-
-
+<!-- https://www.fer.unizg.hr/_pub/themes_static/fer2016/default/img/FER_logo.png -->
+## <img src="images/FER.png" alt="FER" align="right" height="28">Faculty of Electrical Engineering and Computing
 
 ### AI Research Lab Management - _AIReLM_
 
-## **Team:** 
-### Frontend
+**Team:** _fnm.java_ `<TG01.3>`<br><br>
+**Supervisor:** Associate Professor Vlado Sruk, PhD<br>
+**Assistant:** Docent Miljenko Krhen, PhD<br><br>
 
-- **Marko Flegar - _team lead_**
-- **Antonija Pandžić**
-- **Filip Alaber**
-
-### Backend
-
-- **Josip Koprivnjak**
-- **Antonio Tolić**
-- **Vedran Maksić**
-- **Niko Žužul**
-
- _fnm.java_ `<TG01.3>`<br>
-**Supervisor:** Associate Professor Vlado Sruk, PhD
+| Name             | GitHub account                                           | Role |
+|------------------|----------------------------------------------------------|------|
+| Filip Alaber     | [@GrmiSijeva](https://github.com/GrmiSijeva)             | ![Docs](https://img.shields.io/badge/Docs-1B1F24?logo=github&logoColor=white)<br>![Frontend](https://img.shields.io/badge/Frontend-36393F?logo=react&logoColor=61DAFB)<br>![Design](https://img.shields.io/badge/Design-DA461B?logo=figma&logoColor=white) |
+| Marko Flegar     | [@mflegar](https://github.com/mflegar)                   | ![Docs](https://img.shields.io/badge/Docs-1B1F24?logo=github&logoColor=white)<br>![Frontend](https://img.shields.io/badge/Frontend-36393F?logo=react&logoColor=61DAFB)<br>![DevOps](https://img.shields.io/badge/DevOps-2088FF?logo=github-actions&logoColor=white) |
+| Josip Koprivnjak | [@Josip-Koprivnjak](https://github.com/Josip-Koprivnjak) | ![Docs](https://img.shields.io/badge/Docs-1B1F24?logo=github&logoColor=white)<br>![Backend](https://img.shields.io/badge/Backend-6DB33F?logo=spring-boot&logoColor=white) |
+| Vedran Maksić    | [@VedranMaksic](https://github.com/VedranMaksic)         | ![Docs](https://img.shields.io/badge/Docs-1B1F24?logo=github&logoColor=white)<br>![Backend](https://img.shields.io/badge/Backend-6DB33F?logo=spring-boot&logoColor=white) |
+| Antonija Pandžić | [@Antonija-Pandzic](https://github.com/Antonija-Pandzic) | ![Docs](https://img.shields.io/badge/Docs-1B1F24?logo=github&logoColor=white)<br>![Frontend](https://img.shields.io/badge/Frontend-36393F?logo=react&logoColor=61DAFB) |
+| Antonio Tolić    | [@antoniotolic](https://github.com/antoniotolic)         | ![Docs](https://img.shields.io/badge/Docs-1B1F24?logo=github&logoColor=white)<br>![Backend](https://img.shields.io/badge/Backend-6DB33F?logo=spring-boot&logoColor=white) |
+| Niko Žužul       | [@NikoZuzul](https://github.com/NikoZuzul)               | ![Docs](https://img.shields.io/badge/Docs-1B1F24?logo=github&logoColor=white)<br>![Backend](https://img.shields.io/badge/Backend-6DB33F?logo=spring-boot&logoColor=white) |
