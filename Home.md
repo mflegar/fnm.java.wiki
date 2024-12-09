@@ -1,10 +1,10 @@
 # Software Engineering - Fall 2024
 
 <!-- https://www.fer.unizg.hr/_pub/themes_static/fer2016/default/img/UniZg_logo.png -->
-## <img src="images/UNIZG.png" alt="UNIZG" align="right" height="32">University of Zagreb
+## <img src="/mflegar/fnm.java/wiki/images/unizg.png" alt="UNIZG" align="right" height="32">University of Zagreb
 
 <!-- https://www.fer.unizg.hr/_pub/themes_static/fer2016/default/img/FER_logo.png -->
-## <img src="images/FER.png" alt="FER" align="right" height="28">Faculty of Electrical Engineering and Computing
+## <img src="/mflegar/fnm.java/wiki/images/fer.png" alt="FER" align="right" height="28">Faculty of Electrical Engineering and Computing
 
 ### AI Research Lab Management - _AIReLM_
 
