@@ -2,7 +2,7 @@
 
 | Request ID | Description | Priority | Source | Acceptance criteria |
 |------------|-------------|----------|--------|---------------------|
-| F-001 |**Login** is done through the oAuth2 system. There is a login button displayed on the screen.| High | It is necessary that user already has a Github account.|
+| F-001 |**Login** is done through the oAuth2 system. There is a login button displayed on the screen.| High |It is necessary that user already has a Github account.|
 | F-002 |There is **Create Institution** button displayed on the screen, clicking on which the user is shown the form that needs to be filled in with the appropriate data in order for the institution to be created. | Medium | Stakeholder request | Upon creation, the institution is saved in the database, and data about that institution can later be found at the following route: /institution/:name. The user who created the institution becomes the **institution's owner**.|
 | F-003 |There is **Join Institution** button displayed on the screen, clicking on which the user (researcher) is shown the institutions in which he is not yet present. If he wants, he can request access to the institution by selecting the institution and clicking on the **Submit to Join** button.|Medium |Stakeholder request| If the user decides to join the institution, the owner of that institution receives a notification in the form: "accept" or "reject".| 
 | F-004 |**Viewing all institution expenses** -> There is "Institution expenses" button displayed on the screen on the /institution/:name route. By clicking on it, there are all expenses of the certain institution shown on the screen. | Medium | Stakeholder request | Access to this step is provided only to the owner of the institution. |
