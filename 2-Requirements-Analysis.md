@@ -15,7 +15,7 @@
 | F-011 |**Searching Arxiv database** -> There is "Search" button displayed on the /:name/:projectName route, clicking on which the user can search this database by specific categories. | Medium | Stakeholder request | This request can be executed by all users.|
 | F-012 |**Viewing tasks** -> There is "Tasks" category on the /:name/:projectName route, clicking on which the user can see tasks for each person on the project. | High | Stakeholder request | Access to this step is provided only to the project leader. |
 | F-013 |**Assigning tasks** -> There is "Add new task" button shown within "Tasks" category , clicking on which the user can add new task for each person working on the project. | High | Stakeholder request | Access to this step is provided only to the project leader. |
-| F-014 |**Ending tasks** -> There is "End Task" button shown within "Tasks" category, clicking on which the task is marked as done. | Medium | Stakeholder request | Access to this step is provided to the project leader. | Access to this actionis possible for both: the project leader and the researcher. |
+| F-014 |**Ending tasks** -> There is "End Task" button shown within "Tasks" category, clicking on which the task is marked as done. | Medium | Stakeholder request | Access to this actionis possible for both: the project leader and the researcher. |
 
 
 # Other Requirements
