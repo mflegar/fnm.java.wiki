@@ -152,13 +152,17 @@ Note: Contributions to activities should be listed in hours per group member by 
 | Activity Diagram                 |                  |                  |                       |                   |    10 h               |                   |                |
 | Component Diagram                |                  |                  |                       |                   |    12 h               |                   |                |
 | Technologies and Tools Used      |                  |                  |                       |      3 h           |    3 h               |                   |                |
-| Solution Testing          |       15-20 h           |                  |                 |              |                      |          15-20 h         |                |
+| Solution Testing          |       15-20 h           |                  |                 |              |                      |                 |                | 15-20 h  |
 | Deployment Diagram               |                  |                  |                       |     6 h           |                      |                   |                |
 | Deployment Instructions          |                  |                  |                       |                   |                      |                   |                |
 | Meeting Log         1 h          |                  |                  |                       |                   |                      |                   |                |
 | Conclusion and Future Work       |                  |                  |                       |       1 h         |                      |                   |                |
-| Literature List                  |      2 h        |                  |                       |                   |                      |                   |                |
-| Additional items as divided among team|            |                  |                       |                   |                      |                   |                |
+| Literature List                  |                  |  2 h             |                       |                   |                      |                   |                |
+| Literature List                  |                  |  2 h             |                       |                   |                      |                   |                |
+| Literature List                  |                  |  2 h             |                       |                   |                      |                   |                |
+| Literature List                  |                  |  2 h             |                       |                   |                      |                   |                |
+| Literature List                  |                  |  2 h             |                       |                   |                      |                   |                |
+| Literature List                  |                  |  2 h             |                       |                   |                      |                   |                |
 
 
 
