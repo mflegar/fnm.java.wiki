@@ -152,7 +152,7 @@ Note: Contributions to activities should be listed in hours per group member by 
 | Activity Diagram                 |                  |                  |                       |                   |    10 h               |                   |                |
 | Component Diagram                |                  |                  |                       |                   |    12 h               |                   |                |
 | Technologies and Tools Used      |                  |                  |                       |      3 h           |    3 h               |                   |                |
-| Solution Testing|     20-25 h     |                  |                       |      3 h           |    3 h               |                   |                | 20-25 h         |
+| Sequence Diagrams                |   5-6 h          |                  |                       |                   |                      | 11-12 h                  | 11-12 h        |
 | Deployment Diagram               |                  |                  |                       |     6 h           |                      |                   |                |
 | Deployment Instructions          |                  |                  |                       |                   |                      |                   |                |
 | Meeting Log         1 h          |                  |                  |                       |                   |                      |                   |                |
