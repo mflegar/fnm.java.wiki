@@ -147,17 +147,17 @@ Note: Contributions to activities should be listed in hours per group member by 
 | Description of Other Requirements|                  |       1-2 h      |                       |                   |                      |                   |                |
 | System Architecture and Design   |                  |                  |                       |                   | 5-6 h                |                   |                |
 | Database                         |  2-3 h           | 7-8 h            |  7-8 h                |                   |  6-7 h               |                   |                |
-| Class Diagrams                    |                  |                  | 3-4 h                 |  3-4 h            |                     | 3-4 h                  |                |
-| State Diagram                    |                  |                  |                       |                   |                      |                   |                |
-| Activity Diagram                 |                  |                  |                       |                   |                      |                   |                |
-| Component Diagram                |                  |                  |                       |                   |                      |                   |                |
-| Technologies and Tools Used      |                  |                  |                       |                   |                      |                   |                |
-| Solution Testing                 |                  |                  |  6-7 h                | 8-9 h             |                      | 8-9 h                  |                |
-| Deployment Diagram               |                  |                  |                       |                   |                      |                   |                |
+| Class Diagrams                    |                  |                  | 4-5 h                 |  4-5 h           |                     | 4-5 h                  |                |
+| State Diagram                    |                  |                  |                       |                   |                      |                   |   15 h         |
+| Activity Diagram                 |                  |                  |                       |                   |    10 h               |                   |                |
+| Component Diagram                |                  |                  |                       |                   |    12 h               |                   |                |
+| Technologies and Tools Used      |                  |                  |                       |      3 h           |    3 h               |                   |                |
+| Solution Testing          |       15-20 h           |                  |                 |              |                      |          15-20 h         |                |
+| Deployment Diagram               |                  |                  |                       |     6 h           |                      |                   |                |
 | Deployment Instructions          |                  |                  |                       |                   |                      |                   |                |
-| Meeting Log                      |                  |                  |                       |                   |                      |                   |                |
-| Conclusion and Future Work       |                  |                  |                       |                   |                      |                   |                |
-| Literature List                  |                  |                  |                       |                   |                      |                   |                |
+| Meeting Log         1 h          |                  |                  |                       |                   |                      |                   |                |
+| Conclusion and Future Work       |                  |                  |                       |       1 h         |                      |                   |                |
+| Literature List                  |      2 h        |                  |                       |                   |                      |                   |                |
 | Additional items as divided among team|            |                  |                       |                   |                      |                   |                |
 
 
