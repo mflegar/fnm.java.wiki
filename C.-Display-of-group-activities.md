@@ -174,6 +174,8 @@ Include a change review diagram for the project's files. At the end of the proje
 
 ![Commits over time](https://github.com/user-attachments/assets/d5ec59c3-0185-42e6-b349-95f7f1009532)
 
+![nez](https://github.com/user-attachments/assets/323c1e9a-348c-493a-b411-1748a3df366d)
+
 ![slika](https://github.com/user-attachments/assets/69068d3c-12cc-4a62-9e42-45d8d3dc7bfc)
 
 ![slika2](https://github.com/user-attachments/assets/1b8cd08d-f03f-4ee4-adce-39d85c0833c9)
