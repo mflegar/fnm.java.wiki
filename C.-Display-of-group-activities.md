@@ -172,8 +172,55 @@ In this section, a meeting log/weekly activity report should be regularly update
 
 Include a change review diagram for the project's files. At the end of the project, import the generated GitHub graphs into this chapter of the documentation. Project diagrams can be obtained from the GitHub Repository menu, by clicking on the Contributors section.
 
+![Commits over time](https://github.com/user-attachments/assets/d5ec59c3-0185-42e6-b349-95f7f1009532)
+
+![slika](https://github.com/user-attachments/assets/69068d3c-12cc-4a62-9e42-45d8d3dc7bfc)
+
+![slika2](https://github.com/user-attachments/assets/1b8cd08d-f03f-4ee4-adce-39d85c0833c9)
+
 # Key Challenges and Solutions
 
-* Conclusion
-* Challenge Description: Key challenges faced during the project (e.g., development delays, technical issues).
-* Solutions: How the challenges were resolved and lessons learned that contributed to team progress.
+### Development Delays
+
+#### Challenge :
+
+The project experienced delays due to miscommunication within the team and unclear task allocation. This led to some team members working on redundant tasks or waiting for dependencies to be resolved.
+
+#### Solution :
+
+We implemented daily stand-up meetings and a project management tool (e.g., Jira or Trello) to improve task tracking and communication. By breaking down large tasks into smaller, manageable units with clear ownership, the team was able to regain momentum and meet milestones efficiently.
+
+### Technical issues
+
+#### Challenge :
+
+Integrating the frontend (React) with the backend (Spring) introduced challenges such as mismatched API endpoints, CORS errors, and inconsistent data structures.
+
+#### Solution :
+
+Regular integration testing was introduced, along with detailed API documentation. We also used tools like Postman to verify API responses and configured proper CORS policies on the backend.
+
+### Deployment Complexity
+
+#### Challenge :
+
+Deploying the application on AWS EC2 and managing domain configuration with Route 53 required overcoming a steep learning curve, especially when troubleshooting SSH and server configurations.
+
+#### Solution :
+
+The team documented the deployment process step-by-step and relied on community forums and AWS documentation for troubleshooting. Using automation scripts for repetitive tasks further streamlined the deployment process.
+
+### Dependency Management
+
+#### Challenge : 
+
+Managing dependencies for both Node.js (frontend) and Gradle (backend) occasionally caused version conflicts and unexpected behavior in the application.
+
+#### Solution :
+
+Dependency versions were locked using package managers (package-lock.json for Node.js) and Gradle's version catalog. Additionally, the team adopted semantic versioning to minimize conflicts during updates.
+
+## Conclusion
+
+Despite facing challenges such as communication gaps, integration issues, and deployment hurdles, the team successfully delivered a fully functional application. By addressing these challenges head-on with strategic solutions like improved communication, regular testing, and proper documentation, we enhanced both the project's outcome and the team’s workflows.
+These improvements not only helped in completing the project but also provided a foundation for more efficient collaboration in future endeavors.
