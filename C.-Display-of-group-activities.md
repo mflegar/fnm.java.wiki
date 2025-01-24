@@ -155,7 +155,7 @@ Note: Contributions to activities should be listed in hours per group member by 
 | Solution Testing                |   20-25 h         |                  |                       |                   |                      |                 | 20-25 h       |
 | Deployment Diagram               |                  |                  |                       |     6 h           |                      |                   |                |
 | Deployment Instructions          |                  |                  |                       |                   |                      |                   |                |
-| Meeting Log                      |                  |                  |                       |                   |                      |                   |                |
+| Literature list                      |   3 h               |                  |                       |                   |                      |                   |                |
 | Conclusion and Future Work       |                  |                  |                       |                |    1h                    |                   |                |
 |Updated database entities|        |              |                       |                   |                      |    6 h               |                |                 |
 | Updated services and repositories  |                  |               |                       |                   |                      |   8 h                |                |
