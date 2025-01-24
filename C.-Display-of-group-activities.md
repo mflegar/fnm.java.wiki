@@ -166,7 +166,8 @@ Note: Contributions to activities should be listed in hours per group member by 
 | Working on frontend                 |                  |               |                       |                |                      |    10-15 h               |              |
 | Working on e-mail component                |                  |               |     10-15 h     |                |                      |                 |              |
 | Adding ActorRoleInstitution     |                  |               |          |    10 h          |                      |                 |              |              |
-| Adding ArxivSearchComponent   |                  |               |          |              |                      |                 |              |10-15 h       |
+| Adding ActorRoleInstitution     |                  |               |          |    10 h          |                      |                 |     10-15 h         |              |
+
 | Adding some components to the application    |                  |               |          |    10 h          |                      |                 |   10 h        |    
 | Token fix     |           |               |    10 h      |              |                      |                 |   10 h        |    |
 | Updating task controller              |           |               |         |      8 h        |                      |                 |   10 h        |    |
