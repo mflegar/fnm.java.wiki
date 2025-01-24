@@ -142,7 +142,7 @@ In this section, a meeting log/weekly activity report should be regularly update
 | State Diagram                    |                  |                  |                       |                   |                      |                   |   15 h         |
 | Activity Diagram                 |                  |                  |                       |                   |    10 h               |                   |                |
 | Component Diagram                |                  |                  |                       |                   |    12 h               |                   |                |
-| Technologies and Tools Used      |                  |                  |                       |      3 h           |    3 h               |                   |                |
+| Technologies and Tools Used      |                  |                  |                       |      3 h           |    1 h               |                   |                |
 | Solution Testing                |   20-25 h         |                  |                       |                   |                      |                 | 20-25 h       |
 | Deployment Diagram               |                  |                  |                       |               |                      |                   |                |
 | Deployment Instructions          |                  |                  |                       |                   |                      |                   |                |
