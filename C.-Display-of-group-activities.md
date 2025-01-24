@@ -157,9 +157,9 @@ Note: Contributions to activities should be listed in hours per group member by 
 | Deployment Instructions          |                  |                  |                       |                   |                      |                   |                |
 | Meeting Log         1 h          |                  |                  |                       |                   |                      |                   |                |
 | Conclusion and Future Work       |                  |                  |                       |       1 h         |                      |                   |                |
-|Updated database entities|        |              |                       |                   |                      |                   |   6 h             |                 |
+|Updated database entities|        |              |                       |                   |                      |    6 h               |                |                 |
 | Updated services and repositories  |                  |               |                       |                   |                      |   8 h                |                |
-| Logout page                 |                  |  2 h             |                       |                   |        7 h              |                   |                |
+| Logout page                 |                  |              |                       |                   |        4 h              |                   |                |
 | Updated services               |                  |              |        8 h               |                   |                      |                   |                |
 | Added endpoint to get expenses by institution      |                  |                    |    6 h               |                   |                      |                   |                |
 | Notification controller                  |                  |               |                       |     7 h              |                      |                   |              |
@@ -167,11 +167,11 @@ Note: Contributions to activities should be listed in hours per group member by 
 | Working on e-mail component                |                  |               |     10-15 h     |                |                      |                 |              |
 | Adding ActorRoleInstitution     |                  |               |          |    10 h          |                      |                 |              |              |
 | Adding arxivSearchComponent   |                  |               |          |            |                      |                 |     10-15 h         |              
-| Adding some components to the application    |                  |               |          |              |                      |    10 h             |          |    
-| Token fix     |           |               |    8 h      |              |                      |                 |   10 h        |    |
+| Adding some components to the application    |                  |               |          |              |                      |    12 h             |          |    
+| Token fix     |           |               |    8 h      |              |                      |                 |           |    |
 | Updating task controller              |           |               |         |      8 h        |                      |                 |          |    |
-| Creating new institution             |           |               |         |              |      8 h                |                 |           |    |
-| Creating PDF functionality            |           |               |         |              |                      |                 |   8 h       |    |
+| Creating new institution             |           |               |         |              |      6 h                |                 |           |    |
+| Creating PDF functionality            |           |               |         |              |                      |       8 h          |         |    |
 | Working on admin role  |             |               |   8 h      |              |                      |                 |        |    |
 
 
