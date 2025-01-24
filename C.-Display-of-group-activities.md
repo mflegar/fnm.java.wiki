@@ -173,7 +173,8 @@ Note: Contributions to activities should be listed in hours per group member by 
 | Creating new institution             |           |               |         |              |      6 h                |                 |           |    |
 | Creating PDF functionality            |           |               |         |              |                      |       8 h          |         |    |
 | Working on admin role  |             |               |   8 h      |              |                      |                 |        |    |
-| Deploy fixing  |  15 -20 h         |               |    3-5 h     |              |                      |                 |   3-5 h     |    |
+| Deploy fixing  |         |   20-25 h              |    3-5 h     |              |                      |                 |   3-5 h     |    |
+| Presentation making  |  7-8 h        |               |        |              |                      |                 |       |    |
 
 
 
