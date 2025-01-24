@@ -105,10 +105,6 @@ In this section, a meeting log/weekly activity report should be regularly update
 
 # Activity Table
 
-_**Continuous Updates**_
-
-Note: Contributions to activities should be listed in hours per group member by activity. Specify how many hours each person dedicated to each component. You can structure this as a table or list contributions by person.
-
 * Project Management 
 * Project Task Description 
 * Functional Requirements 
@@ -129,11 +125,6 @@ Note: Contributions to activities should be listed in hours per group member by 
 * Meeting Log  
 * Conclusion and Future Work  
 * Literature List  
-* Additional items as divided among team  
-   * e.g., initial page creation  
-   * database creation  
-   * database connection  
-   * presentation preparation  
 
 ## Each person's contribution to specific project components:
 | **Activity**                     | **Filip Alaber** | **Marko Flegar** | **Josip Koprivnjak** | **Vedran Maksić** | **Antonija Pandžić** | **Antonio Tolić** | **Niko Žužul** |
@@ -155,7 +146,7 @@ Note: Contributions to activities should be listed in hours per group member by 
 | Solution Testing                |   20-25 h         |                  |                       |                   |                      |                 | 20-25 h       |
 | Deployment Diagram               |                  |                  |                       |     6 h           |                      |                   |                |
 | Deployment Instructions          |                  |                  |                       |                   |                      |                   |                |
-| Literature list                      |   3 h               |                  |                       |                   |                      |                   |                |
+| Literature list                      |                 |     3 h             |                       |                   |                      |                   |                |
 | Conclusion and Future Work       |                  |                  |                       |                |    1h                    |                   |                |
 |Updated database entities|        |              |                       |                   |                      |    6 h               |                |                 |
 | Updated services and repositories  |                  |               |                       |                   |                      |   8 h                |                |
