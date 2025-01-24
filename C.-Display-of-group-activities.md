@@ -128,7 +128,7 @@ In this section, a meeting log/weekly activity report should be regularly update
 
 ## Each person's contribution to specific project components:
 | **Activity**                     | **Filip Alaber** | **Marko Flegar** | **Josip Koprivnjak** | **Vedran Maksić** | **Antonija Pandžić** | **Antonio Tolić** | **Niko Žužul** |
-|----------------------------------|------------------|------------------|-----------------------|-------------------|----------------------|-------------------|------------------|
+|----------------------------------|------------------|------------------|-----------------------|-------------------|----------------------|-------------------|-------------------|
 | Project Management               |                  |  4-5 h           |                       |                   |                      | 13-15 h                  |                |
 | Project Task Description         |  2 h             |                  |                       |                   |  6 h                 |                   |                |
 | Functional Requirements          |   4-5 h          |                  |     2 h               |                   |                      |                   |                |
