@@ -163,7 +163,7 @@ Note: Contributions to activities should be listed in hours per group member by 
 | Updated services               |                  |              |        8 h               |                   |                      |                   |                |
 | Added endpoint to get expenses by institution      |                  |                    |    6 h               |                   |                      |                   |                |
 | Notification controller                  |                  |               |                       |     7 h              |                      |                   |              |
-| Working on frontend                 |                  |               |                       |                |                      |    10-15 h               |              |
+| Working on frontend                 |                  |               |                       |                |                      |    20-25 h               |              |
 | Working on e-mail component                |                  |               |     10-15 h     |                |                      |                 |              |
 | Adding ActorRoleInstitution     |                  |               |          |    10 h          |                      |                 |              |              |
 | Adding arxivSearchComponent   |                  |               |          |            |                      |                 |     10-15 h         |              
