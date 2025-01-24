@@ -152,11 +152,11 @@ Note: Contributions to activities should be listed in hours per group member by 
 | Activity Diagram                 |                  |                  |                       |                   |    10 h               |                   |                |
 | Component Diagram                |                  |                  |                       |                   |    12 h               |                   |                |
 | Technologies and Tools Used      |                  |                  |                       |      3 h           |    3 h               |                   |                |
-| Solution Testing                |   20-25 h         |                  |                       |                   |                      | 11-12 h                  | 20-25 h       |
+| Solution Testing                |   20-25 h         |                  |                       |                   |                      |                 | 20-25 h       |
 | Deployment Diagram               |                  |                  |                       |     6 h           |                      |                   |                |
 | Deployment Instructions          |                  |                  |                       |                   |                      |                   |                |
 | Meeting Log         1 h          |                  |                  |                       |                   |                      |                   |                |
-| Conclusion and Future Work       |                  |                  |                       |       1 h         |                      |                   |                |
+| Conclusion and Future Work       |                  |                  |                       |                |    1h                    |                   |                |
 |Updated database entities|        |              |                       |                   |                      |    6 h               |                |                 |
 | Updated services and repositories  |                  |               |                       |                   |                      |   8 h                |                |
 | Logout page                 |                  |              |                       |                   |        4 h              |                   |                |
@@ -173,6 +173,8 @@ Note: Contributions to activities should be listed in hours per group member by 
 | Creating new institution             |           |               |         |              |      6 h                |                 |           |    |
 | Creating PDF functionality            |           |               |         |              |                      |       8 h          |         |    |
 | Working on admin role  |             |               |   8 h      |              |                      |                 |        |    |
+| Deploy fixing  |  15 -20 h         |               |    3-5 h     |              |                      |                 |   3-5 h     |    |
+
 
 
 
