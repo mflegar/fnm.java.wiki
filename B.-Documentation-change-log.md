@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-file MD033 MD041 -->
 | Rev.  | Change Description | Authors | Date |
 |-------|--------------------|---------|------|
 | 0.1   | Created wiki from [template](https://github.com/VladoSruk/Programsko-inzenjerstvo/wiki) | Marko Flegar | 2024-10-22 |
@@ -36,3 +37,7 @@
 | 0.34  | Updated documentation changelog | Marko Flegar | 2024-11-15 |
 | 0.35  | Added class diagrams | Josip Koprivnjak<br>Vedran Maksić<br>Antonio Tolić | 2024-11-15 |
 | 1.0   | Authorized revision bump | Filip Alaber<br>Marko Flegar<br>Josip Koprivnjak<br>Vedran Maksić<br>Antonija Pandžić<br>Antonio Tolić<br>Niko Žužul | 2024-11-15 |
+| 1.1   | Added testing description | Filip Alaber | 2025-01-16 |
+| 1.2   | Touch-ups | Marko Flegar<br>Josip Koprivnjak<br>Vedran Maksić<br>Antonija Pandžić<br>Antonio Tolić<br>Niko Žužul | 2025-01-24 |
+| 1.x   | Continual improvement process | Filip Alaber<br>Marko Flegar<br>Josip Koprivnjak<br>Vedran Maksić<br>Antonija Pandžić<br>Antonio Tolić<br>Niko Žužul | 2025-01 |
+| 2.0   | Authorized revision bump | Filip Alaber<br>Marko Flegar<br>Josip Koprivnjak<br>Vedran Maksić<br>Antonija Pandžić<br>Antonio Tolić<br>Niko Žužul | 2025-01-24 |
