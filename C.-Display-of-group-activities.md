@@ -172,7 +172,7 @@ Note: Contributions to activities should be listed in hours per group member by 
 | Updating task controller              |           |               |         |      8 h        |                      |                 |          |    |
 | Creating new institution             |           |               |         |              |      8 h                |                 |           |    |
 | Creating PDF functionality            |           |               |         |              |                      |                 |   8 h       |    |
-| Working on admin role  |             |               |   8 h      |              |                      |                 |   8 h       |    |
+| Working on admin role  |             |               |   8 h      |              |                      |                 |        |    |
 
 
 
