@@ -129,42 +129,39 @@ In this section, a meeting log/weekly activity report should be regularly update
 ## Each person's contribution to specific project components:
 | **Activity**                     | **Filip Alaber** | **Marko Flegar** | **Josip Koprivnjak** | **Vedran Maksić** | **Antonija Pandžić** | **Antonio Tolić** | **Niko Žužul** |
 |----------------------------------|------------------|------------------|-----------------------|-------------------|----------------------|-------------------|----------------|
-| Project Management               |                  |  4-5 h           |                       |                   |                      |                   |                |
+| Project Management               |                  |  4-5 h           |                       |                   |                      | 13-15 h                  |                |
 | Project Task Description         |  2 h             |                  |                       |                   |  6 h                 |                   |                |
 | Functional Requirements          |   4-5 h          |                  |     2 h               |                   |                      |                   |                |
 | Description of Forms             |                  |                  |                       | 11-12 h           |                      |                   |                |
 | Forms Diagrams                    |                  |                  |   5 h                | 5-6 h             |                      |                   |   4-5 h        |
-| Sequence Diagrams                |   5-6 h          |                  |                       |                   |                      | 11-12 h                  | 11-12 h        |
+| Sequence Diagrams                |             |                  |                       |                   |                      | 11-12 h                  | 11-12 h        |
 | Description of Other Requirements|                  |       1-2 h      |                       |                   |                      |                   |                |
 | System Architecture and Design   |                  |                  |                       |                   | 5-6 h                |                   |                |
-| Database                         |  2-3 h           | 7-8 h            |  7-8 h                |                   |  6-7 h               |                   |                |
+| Database                         |  2 h           | 1 h            |  10-11 h               | 7-8 h                  |  3-4 h               | 20-25 h                  |                |
 | Class Diagrams                    |                  |                  | 4-5 h                 |  4-5 h           |                     | 4-5 h                  |                |
 | State Diagram                    |                  |                  |                       |                   |                      |                   |   15 h         |
 | Activity Diagram                 |                  |                  |                       |                   |    10 h               |                   |                |
 | Component Diagram                |                  |                  |                       |                   |    12 h               |                   |                |
 | Technologies and Tools Used      |                  |                  |                       |      3 h           |    3 h               |                   |                |
 | Solution Testing                |   20-25 h         |                  |                       |                   |                      |                 | 20-25 h       |
-| Deployment Diagram               |                  |                  |                       |     6 h           |                      |                   |                |
+| Deployment Diagram               |                  |                  |                       |               |                      |                   |                |
 | Deployment Instructions          |                  |                  |                       |                   |                      |                   |                |
 | Literature list                      |                 |     3 h             |                       |                   |                      |                   |                |
 | Conclusion and Future Work       |                  |                  |                       |                |    1h                    |                   |                |
-|Updated database entities|        |              |                       |                   |                      |    6 h               |                |                 |
-| Updated services and repositories  |                  |               |                       |                   |                      |   8 h                |                |
+|Updated database entities|        |              |                       | 3-4 h                  |                      |    10-11 h               |                |                 |
+| Updated services and repositories  |                  |               | 11-12 h                      | 6-7 h                  |                      |   15-16 h                |                |
 | Logout page                 |                  |              |                       |                   |        4 h              |                   |                |
-| Updated services               |                  |              |        8 h               |                   |                      |                   |                |
-| Added endpoint to get expenses by institution      |                  |                    |    6 h               |                   |                      |                   |                |
-| Notification controller                  |                  |               |                       |     7 h              |                      |                   |              |
-| Working on frontend                 |                  |               |                       |                |                      |    20-25 h               |              |
+| Updated services               |                  |              |        8 h               | 4 h                  |                      | 8 h                   |                |
+| Working on frontend                 |                  |               |                       |                | 5-7 h                     |    90-120 h               |              |
 | Working on e-mail component                |                  |               |     10-15 h     |                |                      |                 |              |
-| Adding ActorRoleInstitution     |                  |               |          |    10 h          |                      |                 |              |              |
-| Adding arxivSearchComponent   |                  |               |          |            |                      |                 |     10-15 h         |              
-| Adding some components to the application    |                  |               |          |              |                      |    12 h             |          |    
-| Token fix     |           |               |    8 h      |              |                      |                 |           |    |
-| Updating task controller              |           |               |         |      8 h        |                      |                 |          |    |
-| Creating new institution             |           |               |         |              |      6 h                |                 |           |    |
+| Working on backend     |                  |               | 15 h         |    10 h          |                      | 22 h                |              |              |
+| Adding arxivSearchComponent   |                  |               |          |            |                      | 4-5 h                |     10-15 h         |              
+| Adding some components to the application    | 2 h                 | 5 h              |          |              |                      |    22 h             |          |    
+| Token fix     |           |               |         |              |                     | 15 h                |           |    |   |
+| Creating new institution             |           |               |         |              |      6 h                | 3 h                |           |    |
 | Creating PDF functionality            |           |               |         |              |                      |       8 h          |         |    |
-| Working on admin role  |             |               |   8 h      |              |                      |                 |        |    |
-| Deploy fixing  |         |   20-25 h              |    3-5 h     |              |                      |                 |   3-5 h     |    |
+| Working on admin role  |             |               |   3 h      |              |                      | 5 h                |       |    |
+| Deploy fixing  |         |   20-25 h              |    3-5 h     |              |                      | 5-7 h                |    |    |
 | Presentation making  |  7-8 h        |               |        |              |                      |                 |       |    |
 
 
